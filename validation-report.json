@@ -16,11 +16,12 @@
       "local-links-and-fragments": 2526
     },
     "optional-shellcheck": {
-      "status": "passed"
+      "status": "passed",
+      "scripts": 2
     },
     "syntax": {
       "tool-python": 2,
-      "tool-shell": 1,
+      "tool-shell": 2,
       "root-json": 3,
       "embedded-python": 531,
       "embedded-json": 89,

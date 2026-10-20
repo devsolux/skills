@@ -88,6 +88,18 @@ The root `NOTICE` requirement and the centralized legal-prefix mechanism were re
 ./collection.sh db --verify dist/skills.db   # re-reads an artifact and compares it with the Markdown tree
 ```
 
+`skills-db.sh` wraps the day-to-day artifact work on macOS (Apple Silicon or Intel, `/bin/bash` 3.2) and Linux, offline and without touching the consumer's `sources.json`:
+
+```bash
+./skills-db.sh status            # quick report: tree, artifact, provenance and a verdict
+./skills-db.sh check             # ./collection.sh check + artifact verification + freshness; exit 1 when stale
+./skills-db.sh update            # rebuild dist/skills.db from a clean commit, verify, print the candidate entry
+./skills-db.sh install DIR       # copy the verified artifact into DIR as skills-<digest12>.db and print the entry
+./skills-db.sh entry             # print the candidate sources.json reviewed[] entry
+```
+
+The verdict is `CURRENT` when the artifact records the current HEAD, was built from a clean tree and the tree is still clean; `STALE` when HEAD moved since the build; `UNCOMMITTED` when the tree has changes the artifact cannot contain; `DIRTY_BUILD` or `NO_GIT` when the artifact carries no usable provenance. `update` and `install` refuse dirty or unversioned states unless `--allow-dirty` is passed for a development build, which is never production-eligible. `make db-status`, `make db-check` and `make db-update` are equivalent shortcuts; `SKILLS_DB` or `--db PATH` selects another artifact path.
+
 `tools/schema.sql` is the schema (version 1): `manifest` (counts, content digest, Git provenance, builder and SQLite versions), `category`, `skill` (the exact header fields plus byte length, SHA-256, resource count and the SHA-256 of the consumer's instruction view), `skill_body` (the canonical file bytes), `relation` (undirected pairs with `a < b`, so reciprocity holds by construction; `relation_edge` is the two-way view) and `resource` (path, size, hash and line span of every embedded resource; payloads stay inside `skill_body`). STRICT tables and CHECK constraints enforce the header contract inside the database, and the builder asserts `integrity_check` and `foreign_key_check` before compacting the file with `VACUUM INTO` and replacing the output atomically.
 
 The artifact's identity is `manifest.content_digest`: the SHA-256 of the catalog object (`catalogs.json` without `$schema`) serialized with sorted keys, no whitespace and raw UTF-8. It does not depend on the SQLite library version or page layout, so it is the value a consumer pins; `db_sha256` in the provenance record only protects the file transfer. `tests/fixtures/digest-vector.json` fixes that canonical form and is shared with the consumer's tests. `upstream_commit` and `build_dirty` come from the local Git checkout: a database built outside a clean commit reports `null`/`true` and must not be pinned in production. The build needs SQLite 3.37+ through Python's bundled `sqlite3` module; nothing is installed, no network is used and no skill payload is executed.

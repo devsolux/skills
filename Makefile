@@ -11,7 +11,21 @@ GITHUB_FULL ?= $(GITHUB_ORG)/$(GITHUB_REPO)
 GIT_REMOTE_SSH ?= git@github.com:$(GITHUB_FULL).git
 
 .PHONY: git-check github-check github-auth git-init git-main github-initial-commit \
-	github-repo-create github-remote-ssh github-verify github-pull github-push github-bootstrap
+	github-repo-create github-remote-ssh github-verify github-pull github-push github-bootstrap \
+	db-status db-check db-update
+
+# -----------------------------------------------------------------------------
+# skills.db artifact — thin wrappers around ./skills-db.sh (offline, macOS bash 3.2 compatible)
+# -----------------------------------------------------------------------------
+
+db-status:
+	./skills-db.sh status
+
+db-check:
+	./skills-db.sh check
+
+db-update:
+	./skills-db.sh update
 
 git-check:
 	@command -v git >/dev/null 2>&1 || { echo "error: git is required"; exit 1; }

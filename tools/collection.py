@@ -543,8 +543,10 @@ def syntax_checks(root: Path, skills: list[Skill]) -> dict:
     bash = shutil.which('bash')
     if not bash:
         raise CollectionError('bash is required for non-executing shell syntax checks')
-    subprocess.run([bash,'-n',str(root/'collection.sh')],check=True,capture_output=True,text=True)
-    counts['tool-shell'] += 1
+    for script in sorted(root.glob('*.sh')):
+        no_symlinks(root,script)
+        subprocess.run([bash,'-n',str(script)],check=True,capture_output=True,text=True)
+        counts['tool-shell'] += 1
     for path in sorted(root.glob('*.json')):
         no_symlinks(root,path)
         load_json(path.read_text(encoding='utf-8'))
@@ -574,10 +576,11 @@ def shell_lint(root: Path) -> dict:
     shellcheck = shutil.which('shellcheck')
     if shellcheck is None:
         return {'status':'not-installed','note':'Built-in structural lint and bash -n still run; ShellCheck is optional.'}
-    result = subprocess.run([shellcheck,'--shell=bash',str(root/'collection.sh')],capture_output=True,text=True)
+    scripts = [str(path) for path in sorted(root.glob('*.sh'))]
+    result = subprocess.run([shellcheck,'--shell=bash',*scripts],capture_output=True,text=True)
     if result.returncode:
         raise CollectionError('ShellCheck failed:\n' + result.stdout + result.stderr)
-    return {'status':'passed'}
+    return {'status':'passed','scripts':len(scripts)}
 
 
 def materialize(root: Path, skill: Skill, output: Path) -> dict:

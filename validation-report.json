@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "command": "check",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.11.17",
+  "skill-count": 451,
+  "category-count": 36,
+  "relation-pair-count": 814,
+  "embedded-resource-count": 1846,
+  "skill-code-executed": false,
+  "network-used": false,
+  "checks": {
+    "structural-lint": {
+      "status": "passed",
+      "local-links-and-fragments": 2526
+    },
+    "optional-shellcheck": {
+      "status": "passed"
+    },
+    "syntax": {
+      "tool-python": 2,
+      "tool-shell": 1,
+      "root-json": 3,
+      "embedded-python": 531,
+      "embedded-json": 89,
+      "embedded-shell": 3
+    },
+    "catalog": {
+      "status": "passed",
+      "updated-files": []
+    },
+    "tests": {
+      "run": 81,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  }
+}

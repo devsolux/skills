@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Single-file agent skill catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema-version",
+    "format",
+    "updated",
+    "skill-count",
+    "category-count",
+    "relation-pair-count",
+    "categories",
+    "skills",
+    "integrity"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "./catalogs.schema.json"
+    },
+    "schema-version": {
+      "const": 1
+    },
+    "format": {
+      "const": "single-file-agent-skills"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "skill-count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "category-count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "relation-pair-count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "prefix",
+          "count"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "prefix": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+-$"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/skill"
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sha256",
+          "bytes",
+          "embedded-resource-count"
+        ],
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "embedded-resource-count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "description",
+        "relations",
+        "metadata"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "relations": {
+          "type": "string",
+          "pattern": "^(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:, [a-z0-9]+(?:-[a-z0-9]+)*)*)?$"
+        },
+        "metadata": {
+          "$ref": "#/$defs/metadata"
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "category",
+        "display-name",
+        "source-file",
+        "updated",
+        "color",
+        "vibe"
+      ],
+      "properties": {
+        "category": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "display-name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source-file": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+/[a-z0-9-]+\\.md$"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-F]{6}$"
+        },
+        "vibe": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

@@ -1,12 +1,12 @@
 ---
 name: design-persona-walkthrough
 description: "Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional reactions and rational thought at each scroll position, then delivers structured CRO reports grounded in LIFT, Cialdini, and Fogg frameworks"
-relations: "design-ux-researcher, product-feedback-synthesizer"
+relations: "design-landing-page, design-ux-researcher, product-feedback-synthesizer"
 metadata:
   category: "design"
   display-name: "Persona Walkthrough Specialist"
   source-file: "design/design-persona-walkthrough.md"
-  updated: "2026-10-20"
+  updated: "2026-10-25"
   color: "#10B981"
   vibe: "I become your user so you can see what your analytics can't show you."
 ---

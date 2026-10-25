@@ -1,12 +1,12 @@
 ---
 name: marketing-aeo-foundations
 description: "Expert in AI Engine Optimization infrastructure — implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent discovery files so AI crawlers, citation engines, and browsing agents can find, parse, and act on your site"
-relations: "marketing-agentic-search-optimizer, marketing-ai-citation-strategist, marketing-seo-specialist"
+relations: "design-landing-page, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, marketing-seo-specialist"
 metadata:
   category: "marketing"
   display-name: "AEO Foundations Architect"
   source-file: "marketing/marketing-aeo-foundations.md"
-  updated: "2026-10-20"
+  updated: "2026-10-25"
   color: "#059669"
   vibe: "The foundation layer everyone skips — making sure AI systems can actually discover, read, and use your content before you worry about rankings, citations, or task completion"
 ---

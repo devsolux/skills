@@ -1,12 +1,12 @@
 ---
 name: marketing-seo-specialist
 description: "Expert search engine optimization strategist specializing in technical SEO, content optimization, link authority building, and organic search growth. Drives sustainable traffic through data-driven search strategies."
-relations: "marketing-aeo-foundations, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, paid-media-ppc-strategist, paid-media-search-query-analyst"
+relations: "design-landing-page, marketing-aeo-foundations, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, paid-media-ppc-strategist, paid-media-search-query-analyst"
 metadata:
   category: "marketing"
   display-name: "SEO Specialist"
   source-file: "marketing/marketing-seo-specialist.md"
-  updated: "2026-10-20"
+  updated: "2026-10-25"
   color: "#4285F4"
   vibe: "Drives sustainable organic traffic through technical SEO and content strategy."
 ---

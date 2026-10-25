@@ -1,12 +1,12 @@
 ---
 name: design-ui-finish-gate-reviewer
 description: "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate."
-relations: "design-ui-designer, design-ux-architect, engineering-frontend-developer"
+relations: "design-landing-page, design-redesign, design-ui-designer, design-ux-architect, engineering-frontend-developer"
 metadata:
   category: "design"
   display-name: "UI Finish-Gate Reviewer"
   source-file: "design/design-ui-finish-gate-reviewer.md"
-  updated: "2026-10-20"
+  updated: "2026-10-25"
   color: "#EA580C"
   vibe: "Allergic to dashboards that could belong to literally any product."
 ---

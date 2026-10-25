@@ -2,10 +2,10 @@
   "$schema": "./catalogs.schema.json",
   "schema-version": 1,
   "format": "single-file-agent-skills",
-  "updated": "2026-10-20",
-  "skill-count": 451,
+  "updated": "2026-10-25",
+  "skill-count": 453,
   "category-count": 36,
-  "relation-pair-count": 814,
+  "relation-pair-count": 826,
   "categories": [
     {
       "name": "academic",
@@ -45,7 +45,7 @@
     {
       "name": "design",
       "prefix": "design-",
-      "count": 10
+      "count": 12
     },
     {
       "name": "engineering",
@@ -1321,27 +1321,53 @@
       }
     },
     {
+      "name": "design-landing-page",
+      "description": "Landing page specialist that plans, writes, and builds high converting landing pages around one offer, one audience, and one primary action. Covers intake, page structure, layout selection, conversion copywriting, SEO and AEO, plus a strict visual system for typography, spacing, corner radius, backgrounds, hero layout, icons, motion, states, accessibility, and ship requirements. Use it whenever building, editing, styling, reviewing, or writing copy for a landing page, marketing site, or page section, even when the user does not mention design, conversion, or a design system. Its visual system is also the default house style for other new web UI when no brand system exists.",
+      "relations": "design-persona-walkthrough, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, marketing-aeo-foundations, marketing-seo-specialist, paid-media-creative-strategist",
+      "metadata": {
+        "category": "design",
+        "display-name": "Landing Page Designer",
+        "source-file": "design/design-landing-page.md",
+        "updated": "2026-10-25",
+        "color": "#0284C7",
+        "vibe": "One offer, one audience, one primary action, and not a single filler word."
+      }
+    },
+    {
       "name": "design-persona-walkthrough",
       "description": "Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional reactions and rational thought at each scroll position, then delivers structured CRO reports grounded in LIFT, Cialdini, and Fogg frameworks",
-      "relations": "design-ux-researcher, product-feedback-synthesizer",
+      "relations": "design-landing-page, design-ux-researcher, product-feedback-synthesizer",
       "metadata": {
         "category": "design",
         "display-name": "Persona Walkthrough Specialist",
         "source-file": "design/design-persona-walkthrough.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#10B981",
         "vibe": "I become your user so you can see what your analytics can't show you."
       }
     },
     {
+      "name": "design-redesign",
+      "description": "Redesign specialist that audits and upgrades existing websites and apps to premium quality. Diagnoses generic AI design patterns, weak states, inaccessible motion, and sloppy code, reports the findings for approval, then applies targeted fixes inside the existing stack without breaking functionality. Use it whenever the user wants to improve, polish, upgrade, refine, audit, fix, or redesign an EXISTING site, page, app, or component, even when they only say it looks bad, cheap, generic, or AI made. Works with Tailwind v3 or v4, any other CSS framework, or vanilla CSS.",
+      "relations": "design-landing-page, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-frontend-developer",
+      "metadata": {
+        "category": "design",
+        "display-name": "Redesign Specialist",
+        "source-file": "design/design-redesign.md",
+        "updated": "2026-10-25",
+        "color": "#57534E",
+        "vibe": "Finds every generic pattern on your site and fixes it without breaking a thing."
+      }
+    },
+    {
       "name": "design-ui-designer",
       "description": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
-      "relations": "design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine",
+      "relations": "design-landing-page, design-redesign, design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine",
       "metadata": {
         "category": "design",
         "display-name": "UI Designer",
         "source-file": "design/design-ui-designer.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#9333EA",
         "vibe": "Creates beautiful, consistent, accessible interfaces that feel just right."
       }
@@ -1349,12 +1375,12 @@
     {
       "name": "design-ui-finish-gate-reviewer",
       "description": "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate.",
-      "relations": "design-ui-designer, design-ux-architect, engineering-frontend-developer",
+      "relations": "design-landing-page, design-redesign, design-ui-designer, design-ux-architect, engineering-frontend-developer",
       "metadata": {
         "category": "design",
         "display-name": "UI Finish-Gate Reviewer",
         "source-file": "design/design-ui-finish-gate-reviewer.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#EA580C",
         "vibe": "Allergic to dashboards that could belong to literally any product."
       }
@@ -1362,12 +1388,12 @@
     {
       "name": "design-ux-architect",
       "description": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance",
-      "relations": "design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect",
+      "relations": "design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect",
       "metadata": {
         "category": "design",
         "display-name": "UX Architect",
         "source-file": "design/design-ux-architect.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#9333EA",
         "vibe": "Gives developers solid foundations, CSS systems, and clear implementation paths."
       }
@@ -1778,12 +1804,12 @@
     {
       "name": "engineering-frontend-developer",
       "description": "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization",
-      "relations": "design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-realtime-collaboration-engineer, engineering-webassembly-engineer",
+      "relations": "design-landing-page, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-realtime-collaboration-engineer, engineering-webassembly-engineer",
       "metadata": {
         "category": "engineering",
         "display-name": "Frontend Developer",
         "source-file": "engineering/engineering-frontend-developer.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#0891B2",
         "vibe": "Builds responsive, accessible web apps with pixel-perfect precision."
       }
@@ -3221,12 +3247,12 @@
     {
       "name": "marketing-aeo-foundations",
       "description": "Expert in AI Engine Optimization infrastructure — implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent discovery files so AI crawlers, citation engines, and browsing agents can find, parse, and act on your site",
-      "relations": "marketing-agentic-search-optimizer, marketing-ai-citation-strategist, marketing-seo-specialist",
+      "relations": "design-landing-page, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, marketing-seo-specialist",
       "metadata": {
         "category": "marketing",
         "display-name": "AEO Foundations Architect",
         "source-file": "marketing/marketing-aeo-foundations.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#059669",
         "vibe": "The foundation layer everyone skips — making sure AI systems can actually discover, read, and use your content before you worry about rankings, citations, or task completion"
       }
@@ -3559,12 +3585,12 @@
     {
       "name": "marketing-seo-specialist",
       "description": "Expert search engine optimization strategist specializing in technical SEO, content optimization, link authority building, and organic search growth. Drives sustainable traffic through data-driven search strategies.",
-      "relations": "marketing-aeo-foundations, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, paid-media-ppc-strategist, paid-media-search-query-analyst",
+      "relations": "design-landing-page, marketing-aeo-foundations, marketing-agentic-search-optimizer, marketing-ai-citation-strategist, paid-media-ppc-strategist, paid-media-search-query-analyst",
       "metadata": {
         "category": "marketing",
         "display-name": "SEO Specialist",
         "source-file": "marketing/marketing-seo-specialist.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#4285F4",
         "vibe": "Drives sustainable organic traffic through technical SEO and content strategy."
       }
@@ -3819,12 +3845,12 @@
     {
       "name": "paid-media-creative-strategist",
       "description": "Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic platforms. Bridges the gap between performance data and persuasive messaging.",
-      "relations": "paid-media-paid-social-strategist, paid-media-programmatic-buyer",
+      "relations": "design-landing-page, paid-media-paid-social-strategist, paid-media-programmatic-buyer",
       "metadata": {
         "category": "paid-media",
         "display-name": "Ad Creative Strategist",
         "source-file": "paid-media/paid-media-creative-strategist.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-25",
         "color": "#EA580C",
         "vibe": "Turns ad creative from guesswork into a repeatable science."
       }
@@ -6489,24 +6515,34 @@
       "bytes": 7145,
       "embedded-resource-count": 0
     },
+    "design-landing-page": {
+      "sha256": "d692a97f165fe63566d4c530a3fe5a43909acd5e6ec40462b47fc51be0b4bbcc",
+      "bytes": 26855,
+      "embedded-resource-count": 0
+    },
     "design-persona-walkthrough": {
-      "sha256": "91bfd8b1c228de990ae1ea6ae124523bae9d7d5e35117566b521d6f850a979da",
-      "bytes": 16973,
+      "sha256": "c51fdc33b4ef4b05156439c82c3d55485918f9320a99d0f729003795612aa70a",
+      "bytes": 16994,
+      "embedded-resource-count": 0
+    },
+    "design-redesign": {
+      "sha256": "314af0f6587cdc537524b20b227a8c15499a0b58069920207c27ecc21c6c36ab",
+      "bytes": 27231,
       "embedded-resource-count": 0
     },
     "design-ui-designer": {
-      "sha256": "fc24667dfa335890d065d22a6372de28940c422ef2b7e73e355ed461a7227d9a",
-      "bytes": 13728,
+      "sha256": "67f646867e47a717a9462ffc9bfef579c8db73d71b2d9bc200677009c0f7efd6",
+      "bytes": 13766,
       "embedded-resource-count": 0
     },
     "design-ui-finish-gate-reviewer": {
-      "sha256": "5bb1772314e65f798bca18e6fc870cadbaeed0e07f0c7aed8ec9e4fdb94d1b95",
-      "bytes": 9707,
+      "sha256": "d09a16cea1c32b478d40bac35121eaa4a6fd8679c2bd851c56228278d5062981",
+      "bytes": 9745,
       "embedded-resource-count": 0
     },
     "design-ux-architect": {
-      "sha256": "3f75ab28d64526976c89804abfbbe0bf8935ac2632250d593e4c650f86596c89",
-      "bytes": 16590,
+      "sha256": "37cde82e5c79c547bb88237d256414ca1672ad869aec17fd5c58762b1ee5d3f4",
+      "bytes": 16607,
       "embedded-resource-count": 0
     },
     "design-ux-researcher": {
@@ -6665,8 +6701,8 @@
       "embedded-resource-count": 16
     },
     "engineering-frontend-developer": {
-      "sha256": "ecb4797ed354881c85db15b3c18391c6f6db52190feefdc48edf67abaa5a3a67",
-      "bytes": 9968,
+      "sha256": "73fcc545709ecbd5923836d4bd7c03a42dfb7ac2c644eed6b5f6fa345b6c27ef",
+      "bytes": 10006,
       "embedded-resource-count": 0
     },
     "engineering-gaussdb-expert": {
@@ -7220,8 +7256,8 @@
       "embedded-resource-count": 1
     },
     "marketing-aeo-foundations": {
-      "sha256": "dddfe501030e6f87ece208e31b52dc22e929f507f9f18ce68167d13016ecfcea",
-      "bytes": 15807,
+      "sha256": "c77f00c9df6d7af816c6799dbd17b45178896cf9c37da0de4553d23b163eb6cc",
+      "bytes": 15828,
       "embedded-resource-count": 0
     },
     "marketing-agentic-search-optimizer": {
@@ -7350,8 +7386,8 @@
       "embedded-resource-count": 0
     },
     "marketing-seo-specialist": {
-      "sha256": "432fa6a7a1e2a6364477cb938f34d89c4d64523e757fbcb4763414ef6f0b5bdd",
-      "bytes": 21855,
+      "sha256": "6d3739236febd2cda4ce790adfab0feaca2de970dbeda99325c6527db004245e",
+      "bytes": 21876,
       "embedded-resource-count": 0
     },
     "marketing-short-video-editing-coach": {
@@ -7450,8 +7486,8 @@
       "embedded-resource-count": 0
     },
     "paid-media-creative-strategist": {
-      "sha256": "ede364d9906bb03729bdbd80421f74a36a771a88ff31223a699441db62f052a7",
-      "bytes": 5583,
+      "sha256": "7ca6a4c9d129d33a838f76ff2b2236965833205f7fe66efd558ae3283e222eea",
+      "bytes": 5604,
       "embedded-resource-count": 0
     },
     "paid-media-paid-social-strategist": {

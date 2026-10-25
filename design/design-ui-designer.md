@@ -1,12 +1,12 @@
 ---
 name: design-ui-designer
 description: "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity"
-relations: "design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine"
+relations: "design-landing-page, design-redesign, design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine"
 metadata:
   category: "design"
   display-name: "UI Designer"
   source-file: "design/design-ui-designer.md"
-  updated: "2026-10-20"
+  updated: "2026-10-25"
   color: "#9333EA"
   vibe: "Creates beautiful, consistent, accessible interfaces that feel just right."
 ---

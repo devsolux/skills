@@ -1,8 +1,8 @@
 # Agents Skills
 
-**451 single-file skills · 36 categories · 814 reciprocal relation pairs**
+**453 single-file skills · 36 categories · 826 reciprocal relation pairs**
 
-The collection combines 450 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
+The collection combines 452 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
 
 ## Layout and ownership
 

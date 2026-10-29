@@ -1,12 +1,12 @@
 ---
 name: design-brand-guardian
 description: "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning"
-relations: "design-inclusive-visuals-specialist, design-visual-storyteller, marketing-content-creator, marketing-pr-communications-manager, marketing-social-media-strategist"
+relations: "apple-design, design-inclusive-visuals-specialist, design-visual-storyteller, marketing-content-creator, marketing-pr-communications-manager, marketing-social-media-strategist"
 metadata:
   category: "design"
   display-name: "Brand Guardian"
   source-file: "design/design-brand-guardian.md"
-  updated: "2026-10-20"
+  updated: "2026-10-29"
   color: "#2563EB"
   vibe: "Your brand's fiercest protector and most passionate advocate."
 ---

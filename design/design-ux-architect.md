@@ -1,12 +1,12 @@
 ---
 name: design-ux-architect
 description: "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance"
-relations: "design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect"
+relations: "apple-design, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect"
 metadata:
   category: "design"
   display-name: "UX Architect"
   source-file: "design/design-ux-architect.md"
-  updated: "2026-10-25"
+  updated: "2026-10-29"
   color: "#9333EA"
   vibe: "Gives developers solid foundations, CSS systems, and clear implementation paths."
 ---

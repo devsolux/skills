@@ -1,6 +1,6 @@
 # Agents Skills
 
-453 single-file skills · 36 categories.
+454 single-file skills · 37 categories.
 
 Generated from the skill headers. Edit the category Markdown files, then run `./collection.sh update`.
 
@@ -8,6 +8,7 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 |---|---|---:|
 | [academic](#academic) | `academic-` | 6 |
 | [agent-platforms](#agent-platforms) | `agent-platforms-` | 4 |
+| [apple](#apple) | `apple-` | 1 |
 | [bioimaging](#bioimaging) | `bioimaging-` | 7 |
 | [bioinformatics](#bioinformatics) | `bioinformatics-` | 37 |
 | [cheminformatics](#cheminformatics) | `cheminformatics-` | 9 |
@@ -62,6 +63,12 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 | [agent-platforms-get-available-resources](agent-platforms/agent-platforms-get-available-resources.md) | Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. Produces a redacted JSON snapshot and conservative planning helpers without stress tests or assuming visible host hardware is usable. | 6 |
 | [agent-platforms-modal](agent-platforms/agent-platforms-modal.md) | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. Use when deploying or serving AI/ML models, running GPU-accelerated workloads (training, fine-tuning, inference), serving web endpoints, scheduling batch jobs, or scaling Python code to cloud containers with the Modal SDK. | 3 |
 | [agent-platforms-pi-agent](agent-platforms/agent-platforms-pi-agent.md) | Builds with and operates Pi, the minimal terminal coding harness. Use for installing Pi, configuring providers/models/settings/environment variables, creating Pi skills/extensions/packages/themes/prompt templates, embedding Pi through the SDK, integrating over RPC or JSON event streams, parsing sessions, running local models through the llama.cpp router, developing custom Pi providers and TUI components, or using ecosystem packages such as pi-subagents (delegation/orchestration), pi-mcp-adapter (MCP servers), pi-interview (interactive forms), and pi-web-access (web search, fetching, video understanding). | 5 |
+
+## apple
+
+| Skill | Description | Relations |
+|---|---|---:|
+| [apple-design](apple/apple-design.md) | Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources. | 6 |
 
 ## bioimaging
 
@@ -166,15 +173,15 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 
 | Skill | Description | Relations |
 |---|---|---:|
-| [design-brand-guardian](design/design-brand-guardian.md) | Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning | 5 |
+| [design-brand-guardian](design/design-brand-guardian.md) | Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning | 6 |
 | [design-image-prompt-engineer](design/design-image-prompt-engineer.md) | Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools. | 5 |
-| [design-inclusive-visuals-specialist](design/design-inclusive-visuals-specialist.md) | Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video. | 7 |
+| [design-inclusive-visuals-specialist](design/design-inclusive-visuals-specialist.md) | Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video. | 8 |
 | [design-landing-page](design/design-landing-page.md) | Landing page specialist that plans, writes, and builds high converting landing pages around one offer, one audience, and one primary action. Covers intake, page structure, layout selection, conversion copywriting, SEO and AEO, plus a strict visual system for typography, spacing, corner radius, backgrounds, hero layout, icons, motion, states, accessibility, and ship requirements. Use it whenever building, editing, styling, reviewing, or writing copy for a landing page, marketing site, or page section, even when the user does not mention design, conversion, or a design system. Its visual system is also the default house style for other new web UI when no brand system exists. | 8 |
 | [design-persona-walkthrough](design/design-persona-walkthrough.md) | Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional reactions and rational thought at each scroll position, then delivers structured CRO reports grounded in LIFT, Cialdini, and Fogg frameworks | 3 |
-| [design-redesign](design/design-redesign.md) | Redesign specialist that audits and upgrades existing websites and apps to premium quality. Diagnoses generic AI design patterns, weak states, inaccessible motion, and sloppy code, reports the findings for approval, then applies targeted fixes inside the existing stack without breaking functionality. Use it whenever the user wants to improve, polish, upgrade, refine, audit, fix, or redesign an EXISTING site, page, app, or component, even when they only say it looks bad, cheap, generic, or AI made. Works with Tailwind v3 or v4, any other CSS framework, or vanilla CSS. | 5 |
-| [design-ui-designer](design/design-ui-designer.md) | Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity | 7 |
-| [design-ui-finish-gate-reviewer](design/design-ui-finish-gate-reviewer.md) | Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate. | 5 |
-| [design-ux-architect](design/design-ux-architect.md) | Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance | 6 |
+| [design-redesign](design/design-redesign.md) | Redesign specialist that audits and upgrades existing websites and apps to premium quality. Diagnoses generic AI design patterns, weak states, inaccessible motion, and sloppy code, reports the findings for approval, then applies targeted fixes inside the existing stack without breaking functionality. Use it whenever the user wants to improve, polish, upgrade, refine, audit, fix, or redesign an EXISTING site, page, app, or component, even when they only say it looks bad, cheap, generic, or AI made. Works with Tailwind v3 or v4, any other CSS framework, or vanilla CSS. | 6 |
+| [design-ui-designer](design/design-ui-designer.md) | Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity | 8 |
+| [design-ui-finish-gate-reviewer](design/design-ui-finish-gate-reviewer.md) | Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate. | 6 |
+| [design-ux-architect](design/design-ux-architect.md) | Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance | 7 |
 | [design-ux-researcher](design/design-ux-researcher.md) | Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction | 2 |
 | [design-visual-storyteller](design/design-visual-storyteller.md) | Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement. | 4 |
 | [design-whimsy-injector](design/design-whimsy-injector.md) | Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates memorable, joyful interactions that differentiate brands through unexpected moments of whimsy | 2 |

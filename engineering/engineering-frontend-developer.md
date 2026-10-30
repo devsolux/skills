@@ -1,12 +1,12 @@
 ---
 name: engineering-frontend-developer
 description: "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization"
-relations: "design-landing-page, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-realtime-collaboration-engineer, engineering-webassembly-engineer"
+relations: "design-landing-page, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, dsgvo-website-audit, engineering-realtime-collaboration-engineer, engineering-webassembly-engineer"
 metadata:
   category: "engineering"
   display-name: "Frontend Developer"
   source-file: "engineering/engineering-frontend-developer.md"
-  updated: "2026-10-25"
+  updated: "2026-10-30"
   color: "#0891B2"
   vibe: "Builds responsive, accessible web apps with pixel-perfect precision."
 ---

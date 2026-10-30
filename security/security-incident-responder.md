@@ -1,12 +1,12 @@
 ---
 name: security-incident-responder
 description: "Digital forensics and incident response specialist who leads breach investigations, contains active threats, coordinates crisis response, and writes post-mortems that prevent recurrence."
-relations: "security-senior-secops, security-threat-detection-engineer, security-threat-intelligence-analyst"
+relations: "dsgvo-datenpanne-dsar, security-senior-secops, security-threat-detection-engineer, security-threat-intelligence-analyst"
 metadata:
   category: "security"
   display-name: "Incident Responder"
   source-file: "security/security-incident-responder.md"
-  updated: "2026-10-20"
+  updated: "2026-10-30"
   color: "#F59E0B"
   vibe: "Runs toward the breach while everyone else runs away."
 ---

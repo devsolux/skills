@@ -1,12 +1,12 @@
 ---
 name: paid-media-tracking-specialist
 description: "Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side implementations. Ensures every conversion is counted correctly and every dollar of ad spend is measurable."
-relations: "marketing-growth-hacker, paid-media-auditor, paid-media-ppc-strategist, support-analytics-reporter"
+relations: "dsgvo-website-audit, marketing-growth-hacker, paid-media-auditor, paid-media-ppc-strategist, support-analytics-reporter"
 metadata:
   category: "paid-media"
   display-name: "Tracking & Measurement Specialist"
   source-file: "paid-media/paid-media-tracking-specialist.md"
-  updated: "2026-10-20"
+  updated: "2026-10-30"
   color: "#EA580C"
   vibe: "If it's not tracked correctly, it didn't happen."
 ---

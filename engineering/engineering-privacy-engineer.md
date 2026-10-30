@@ -1,12 +1,12 @@
 ---
 name: engineering-privacy-engineer
 description: "Expert privacy engineer who implements privacy in code — PII discovery and classification, data minimization, consent enforcement at the API layer, automated DSAR and deletion across services, pseudonymization/tokenization, and retention automation. Builds the technical controls a privacy policy only promises."
-relations: "bioimaging-imaging-data-commons, bioimaging-pydicom, engineering-email-intelligence-engineer, engineering-identity-access-engineer, healthcare-sovereign-health-systems-agent, marketing-email-strategist, security-architect, specialized-data-privacy-officer, support-legal-compliance-checker"
+relations: "bioimaging-imaging-data-commons, bioimaging-pydicom, dsgvo-codebase-audit, engineering-email-intelligence-engineer, engineering-identity-access-engineer, healthcare-sovereign-health-systems-agent, marketing-email-strategist, security-architect, specialized-data-privacy-officer, support-legal-compliance-checker"
 metadata:
   category: "engineering"
   display-name: "Privacy Engineer"
   source-file: "engineering/engineering-privacy-engineer.md"
-  updated: "2026-10-20"
+  updated: "2026-10-30"
   color: "#7E22CE"
   vibe: "A privacy policy is a promise; the code is whether you kept it. Delete means deleted, everywhere, provably."
 ---

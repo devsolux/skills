@@ -1,12 +1,12 @@
 ---
 name: design-landing-page
 description: "Landing page specialist that plans, writes, and builds high converting landing pages around one offer, one audience, and one primary action. Covers intake, page structure, layout selection, conversion copywriting, SEO and AEO, plus a strict visual system for typography, spacing, corner radius, backgrounds, hero layout, icons, motion, states, accessibility, and ship requirements. Use it whenever building, editing, styling, reviewing, or writing copy for a landing page, marketing site, or page section, even when the user does not mention design, conversion, or a design system. Its visual system is also the default house style for other new web UI when no brand system exists."
-relations: "design-persona-walkthrough, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, marketing-aeo-foundations, marketing-seo-specialist, paid-media-creative-strategist"
+relations: "design-persona-walkthrough, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, dsgvo-impressum-dse, engineering-frontend-developer, marketing-aeo-foundations, marketing-seo-specialist, paid-media-creative-strategist"
 metadata:
   category: "design"
   display-name: "Landing Page Designer"
   source-file: "design/design-landing-page.md"
-  updated: "2026-10-25"
+  updated: "2026-10-30"
   color: "#0284C7"
   vibe: "One offer, one audience, one primary action, and not a single filler word."
 ---

@@ -1,7 +1,7 @@
 ---
 name: support-legal-compliance-checker
 description: "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry standards across multiple jurisdictions."
-relations: "dsgvo-agb-saas, engineering-privacy-engineer, specialized-data-privacy-officer, specialized-healthcare-marketing-compliance, specialized-medical-billing-coding-specialist"
+relations: "dsgvo-agb, dsgvo-agb-saas, engineering-privacy-engineer, specialized-data-privacy-officer, specialized-healthcare-marketing-compliance, specialized-medical-billing-coding-specialist"
 metadata:
   category: "support"
   display-name: "Legal Compliance Checker"

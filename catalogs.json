@@ -3,9 +3,9 @@
   "schema-version": 1,
   "format": "single-file-agent-skills",
   "updated": "2026-10-30",
-  "skill-count": 461,
+  "skill-count": 462,
   "category-count": 37,
-  "relation-pair-count": 848,
+  "relation-pair-count": 852,
   "categories": [
     {
       "name": "academic",
@@ -50,7 +50,7 @@
     {
       "name": "dsgvo",
       "prefix": "dsgvo-",
-      "count": 7
+      "count": 8
     },
     {
       "name": "engineering",
@@ -1456,9 +1456,22 @@
       }
     },
     {
+      "name": "dsgvo-agb",
+      "description": "AGB reviewer for non-SaaS businesses under German law: general terms for classic commerce, online shops and retail, trades, agencies and service companies — AGB-Kontrolle per §§ 305-310 BGB, consumer-protection duties where customers are Verbraucher (Button-Lösung § 312j BGB, Widerrufsbelehrung §§ 355-357 BGB, price display per PAngV), delivery, Eigentumsvorbehalt, Gewährleistung and liability clauses, and payment terms including optional Paddle/Stripe/PayPal provider notes. Use whenever the user shares or drafts AGB, shop terms, Lieferbedingungen or service terms for a non-SaaS business. For SaaS and subscription-software terms use the companion skill dsgvo-agb-saas.",
+      "relations": "dsgvo-agb-saas, dsgvo-avv-vendors, dsgvo-impressum-dse, support-legal-compliance-checker",
+      "metadata": {
+        "category": "dsgvo",
+        "display-name": "AGB (Allgemeine Geschäftsbedingungen)",
+        "source-file": "dsgvo/dsgvo-agb.md",
+        "updated": "2026-10-30",
+        "color": "#4338CA",
+        "vibe": "Terms that match how the business actually delivers, checked clause by clause."
+      }
+    },
+    {
       "name": "dsgvo-agb-saas",
       "description": "AGB and contract reviewer for B2B SaaS under German law: AGB-Kontrolle per §§ 305-310 BGB, which also applies to B2B terms, transparency and unfair-terms review, core SaaS clauses (Leistungsbeschreibung, SLA, liability caps, Gewährleistung and the digital-content rules of §§ 327 ff. BGB, termination, price changes, IP), and the interface to the mandatory AVV per Art. 28 DSGVO. Use whenever the user shares or drafts AGB, Terms of Service, an MSA or SaaS subscription terms and wants a clause-by-clause risk review with replacement wording. Flags unwirksame Klauseln, Abmahnrisiko and negotiation points separately.",
-      "relations": "dsgvo-avv-vendors, support-legal-compliance-checker",
+      "relations": "dsgvo-agb, dsgvo-avv-vendors, support-legal-compliance-checker",
       "metadata": {
         "category": "dsgvo",
         "display-name": "AGB & SaaS Contracts",
@@ -1471,7 +1484,7 @@
     {
       "name": "dsgvo-avv-vendors",
       "description": "Auftragsverarbeitung and vendor management under the DSGVO: AVV review clause by clause per Art. 28(3), role classification (Verantwortlicher, Auftragsverarbeiter, gemeinsam Verantwortliche per Art. 26), subprocessor control per Art. 28(2)/(4), third-country transfers (adequacy, SCCs plus TIA after Schrems II, supplementary measures, Art. 49 derogations as last resort) and vendor due diligence. Use whenever the user signs, drafts or questions an AVV/DPA, adopts a new processor or SaaS tool, asks about US-cloud transfers, subprocessors, or deletion and return duties. Outputs a risk-ranked contract review and transfer documentation.",
-      "relations": "dsgvo-agb-saas, dsgvo-codebase-audit, dsgvo-datenpanne-dsar, specialized-data-privacy-officer",
+      "relations": "dsgvo-agb, dsgvo-agb-saas, dsgvo-codebase-audit, dsgvo-datenpanne-dsar, specialized-data-privacy-officer",
       "metadata": {
         "category": "dsgvo",
         "display-name": "AVV & Vendor Management",
@@ -1523,7 +1536,7 @@
     {
       "name": "dsgvo-impressum-dse",
       "description": "Impressum and Datenschutzerklärung specialist under German law: mandatory Impressum per § 5 DDG for every entity type and § 18 MStV, privacy policy per Art. 13/14 DSGVO with every mandatory element, placement and reachability rules, and a consistency check between the Datenschutzerklärung, the cookie banner and what the site actually loads. Use whenever the user needs to draft, review or fix an Impressum, Datenschutzerklärung, legal notice or legal-links section, or asks which information a German website must show. Delivers German drafting skeletons; the audit of tracking and consent itself lives in dsgvo-website-audit.",
-      "relations": "design-landing-page, dsgvo-bfsg-accessibility, dsgvo-website-audit",
+      "relations": "design-landing-page, dsgvo-agb, dsgvo-bfsg-accessibility, dsgvo-website-audit",
       "metadata": {
         "category": "dsgvo",
         "display-name": "Impressum & Datenschutzerklärung",
@@ -6073,7 +6086,7 @@
     {
       "name": "support-legal-compliance-checker",
       "description": "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry standards across multiple jurisdictions.",
-      "relations": "dsgvo-agb-saas, engineering-privacy-engineer, specialized-data-privacy-officer, specialized-healthcare-marketing-compliance, specialized-medical-billing-coding-specialist",
+      "relations": "dsgvo-agb, dsgvo-agb-saas, engineering-privacy-engineer, specialized-data-privacy-officer, specialized-healthcare-marketing-compliance, specialized-medical-billing-coding-specialist",
       "metadata": {
         "category": "support",
         "display-name": "Legal Compliance Checker",
@@ -6674,15 +6687,20 @@
       "bytes": 16640,
       "embedded-resource-count": 0
     },
+    "dsgvo-agb": {
+      "sha256": "7178a098ee64dd8ddb38ada5a8a1aa41e8675b1433f37d602bdddcb0c019d2c2",
+      "bytes": 53279,
+      "embedded-resource-count": 3
+    },
     "dsgvo-agb-saas": {
-      "sha256": "7ba7dfb9ef3450cc2045d0ba8f9f093ff4641c687d829f7c4a2271ee9c443955",
-      "bytes": 33030,
+      "sha256": "a7ab79a9dca0e496407470c99c14d755fa583a7fc1decf5847d6e2b344d3ae26",
+      "bytes": 33041,
       "embedded-resource-count": 2
     },
     "dsgvo-avv-vendors": {
-      "sha256": "e936ee252212dde68aa32f0262f823d5e7dddaa05ebf1ed0cb137cb549f5f114",
-      "bytes": 46809,
-      "embedded-resource-count": 3
+      "sha256": "900b032825928f997163c21af7de524711a7276ca63fd9202d933355a76b5c67",
+      "bytes": 58656,
+      "embedded-resource-count": 4
     },
     "dsgvo-bfsg-accessibility": {
       "sha256": "9d593731c2842ad7f0d702bac16d531b4413286e2584791090347d7752d2399d",
@@ -6700,8 +6718,8 @@
       "embedded-resource-count": 4
     },
     "dsgvo-impressum-dse": {
-      "sha256": "389fbfe2499574b4b5f0da2082fb6768b1944e8a4c5254341b99d49c303d395c",
-      "bytes": 46670,
+      "sha256": "8918e56686c2442c57d8d6a0c0ffdb2aeac4848c7b0a814afc2045ba0dda5186",
+      "bytes": 46681,
       "embedded-resource-count": 3
     },
     "dsgvo-website-audit": {
@@ -8450,8 +8468,8 @@
       "embedded-resource-count": 0
     },
     "support-legal-compliance-checker": {
-      "sha256": "af92d6d63bef6ab48f0fad4cb3f79f7792db5e82672e092124228f74293976c2",
-      "bytes": 26960,
+      "sha256": "716e8d7861f8b7b0cb99ada0225581d0ed80e978582cbbfb35d299f7cab7109a",
+      "bytes": 26971,
       "embedded-resource-count": 0
     },
     "support-support-responder": {

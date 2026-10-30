@@ -1,7 +1,7 @@
 ---
 name: dsgvo-agb-saas
 description: "AGB and contract reviewer for B2B SaaS under German law: AGB-Kontrolle per §§ 305-310 BGB, which also applies to B2B terms, transparency and unfair-terms review, core SaaS clauses (Leistungsbeschreibung, SLA, liability caps, Gewährleistung and the digital-content rules of §§ 327 ff. BGB, termination, price changes, IP), and the interface to the mandatory AVV per Art. 28 DSGVO. Use whenever the user shares or drafts AGB, Terms of Service, an MSA or SaaS subscription terms and wants a clause-by-clause risk review with replacement wording. Flags unwirksame Klauseln, Abmahnrisiko and negotiation points separately."
-relations: "dsgvo-avv-vendors, support-legal-compliance-checker"
+relations: "dsgvo-agb, dsgvo-avv-vendors, support-legal-compliance-checker"
 metadata:
   category: "dsgvo"
   display-name: "AGB & SaaS Contracts"

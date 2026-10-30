@@ -1,8 +1,8 @@
 # Agents Skills
 
-**461 single-file skills · 37 categories · 848 reciprocal relation pairs**
+**462 single-file skills · 37 categories · 852 reciprocal relation pairs**
 
-The collection combines 460 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
+The collection combines 461 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
 
 ## Layout and ownership
 
@@ -61,7 +61,7 @@ For example, AnnData connects to Scanpy, scvi-tools, scVelo, cellxgene-census, d
 
 ## Fully contained resources
 
-**1,994 functional resources are embedded in their owning Markdown files** as complete UTF-8 fenced blocks: reference documents, Python and shell helpers, JSON/CSV data, templates, and configuration. Each embedded block carries its resource path, byte length, and SHA-256 checksum. Main-document links to resources point to local inline anchors.
+**1,998 functional resources are embedded in their owning Markdown files** as complete UTF-8 fenced blocks: reference documents, Python and shell helpers, JSON/CSV data, templates, and configuration. Each embedded block carries its resource path, byte length, and SHA-256 checksum. Main-document links to resources point to local inline anchors.
 
 Reference Markdown inside a resource block is literal source text; its relative paths identify other resources in the same file. Open the corresponding inline section rather than looking for a separate reference directory. No hidden sidecar files are needed to read a skill. Cross-skill links are navigation, not permission to execute another capability.
 

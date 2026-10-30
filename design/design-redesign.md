@@ -1,12 +1,12 @@
 ---
 name: design-redesign
 description: "Redesign specialist that audits and upgrades existing websites and apps to premium quality. Diagnoses generic AI design patterns, weak states, inaccessible motion, and sloppy code, reports the findings for approval, then applies targeted fixes inside the existing stack without breaking functionality. Use it whenever the user wants to improve, polish, upgrade, refine, audit, fix, or redesign an EXISTING site, page, app, or component, even when they only say it looks bad, cheap, generic, or AI made. Works with Tailwind v3 or v4, any other CSS framework, or vanilla CSS."
-relations: "apple-design, design-landing-page, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-frontend-developer"
+relations: "design-apple, design-landing-page, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-frontend-developer"
 metadata:
   category: "design"
   display-name: "Redesign Specialist"
   source-file: "design/design-redesign.md"
-  updated: "2026-10-29"
+  updated: "2026-10-30"
   color: "#57534E"
   vibe: "Finds every generic pattern on your site and fixes it without breaking a thing."
 ---

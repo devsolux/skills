@@ -1,8 +1,8 @@
 # Agents Skills
 
-**453 single-file skills · 36 categories · 826 reciprocal relation pairs**
+**454 single-file skills · 36 categories · 832 reciprocal relation pairs**
 
-The collection combines 452 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
+The collection combines 453 primary definitions and one clearly labeled, optional backend-memory integration example. Each skill has exactly one canonical Markdown file. Existing short categories are retained; `engineering`, `gis`, and `research` are shared rather than duplicated.
 
 ## Layout and ownership
 
@@ -61,7 +61,7 @@ For example, AnnData connects to Scanpy, scvi-tools, scVelo, cellxgene-census, d
 
 ## Fully contained resources
 
-**1,846 functional resources are embedded in their owning Markdown files** as complete UTF-8 fenced blocks: reference documents, Python and shell helpers, JSON/CSV data, templates, and configuration. Each embedded block carries its resource path, byte length, and SHA-256 checksum. Main-document links to resources point to local inline anchors.
+**1,974 functional resources are embedded in their owning Markdown files** as complete UTF-8 fenced blocks: reference documents, Python and shell helpers, JSON/CSV data, templates, and configuration. Each embedded block carries its resource path, byte length, and SHA-256 checksum. Main-document links to resources point to local inline anchors.
 
 Reference Markdown inside a resource block is literal source text; its relative paths identify other resources in the same file. Open the corresponding inline section rather than looking for a separate reference directory. No hidden sidecar files are needed to read a skill. Cross-skill links are navigation, not permission to execute another capability.
 
@@ -74,7 +74,7 @@ To run a helper after reviewing its code, materialize the chosen skill into a **
 
 Run reviewed helper commands from the materialized directory. Runtime dependencies and external services still have to be provided intentionally; a single-file package cannot make a remote service, scientific Python environment, hardware device, or dataset available. The optional memory variant likewise does not create or activate a memory server.
 
-**Size tradeoff:** preserving full resources makes some files large; the largest is approximately 1.1 MB. Use the catalog for discovery and load only the selected instructions/resources. Do not load the whole collection or expand every relation into one agent context.
+**Size tradeoff:** preserving full resources makes some files large; the largest is approximately 1.2 MB. Use the catalog for discovery and load only the selected instructions/resources. Do not load the whole collection or expand every relation into one agent context.
 
 The root `NOTICE` requirement and the centralized legal-prefix mechanism were removed on 2026-10-20 by owner decision; resource markers carry only `path`, `encoding`, `bytes` and `sha256`. Attribution for imported third-party material is handled outside this collection and is not restored by `materialize`.
 

@@ -1,12 +1,12 @@
 ---
 name: design-inclusive-visuals-specialist
 description: "Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video."
-relations: "apple-design, design-brand-guardian, design-visual-storyteller, engineering-i18n-engineer, engineering-section-508-specialist, engineering-uswds-developer, marketing-content-creator, specialized-language-translator"
+relations: "design-apple, design-brand-guardian, design-visual-storyteller, engineering-i18n-engineer, engineering-section-508-specialist, engineering-uswds-developer, marketing-content-creator, specialized-language-translator"
 metadata:
   category: "design"
   display-name: "Inclusive Visuals Specialist"
   source-file: "design/design-inclusive-visuals-specialist.md"
-  updated: "2026-10-29"
+  updated: "2026-10-30"
   color: "#4DB6AC"
   vibe: "Defeats systemic AI biases to generate culturally accurate, affirming imagery."
 ---

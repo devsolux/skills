@@ -5,7 +5,7 @@
   "machine": "arm64",
   "python": "3.11.18",
   "skill-count": 454,
-  "category-count": 37,
+  "category-count": 36,
   "relation-pair-count": 832,
   "embedded-resource-count": 1974,
   "skill-code-executed": false,

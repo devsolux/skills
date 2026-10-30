@@ -1,6 +1,6 @@
 # Agents Skills
 
-454 single-file skills · 37 categories.
+454 single-file skills · 36 categories.
 
 Generated from the skill headers. Edit the category Markdown files, then run `./collection.sh update`.
 
@@ -8,13 +8,12 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 |---|---|---:|
 | [academic](#academic) | `academic-` | 6 |
 | [agent-platforms](#agent-platforms) | `agent-platforms-` | 4 |
-| [apple](#apple) | `apple-` | 1 |
 | [bioimaging](#bioimaging) | `bioimaging-` | 7 |
 | [bioinformatics](#bioinformatics) | `bioinformatics-` | 37 |
 | [cheminformatics](#cheminformatics) | `cheminformatics-` | 9 |
 | [clinical-research](#clinical-research) | `clinical-research-` | 6 |
 | [data-science](#data-science) | `data-science-` | 15 |
-| [design](#design) | `design-` | 12 |
+| [design](#design) | `design-` | 13 |
 | [engineering](#engineering) | `engineering-` | 74 |
 | [finance](#finance) | `finance-` | 5 |
 | [game-development](#game-development) | `game-development-` | 21 |
@@ -63,12 +62,6 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 | [agent-platforms-get-available-resources](agent-platforms/agent-platforms-get-available-resources.md) | Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. Produces a redacted JSON snapshot and conservative planning helpers without stress tests or assuming visible host hardware is usable. | 6 |
 | [agent-platforms-modal](agent-platforms/agent-platforms-modal.md) | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. Use when deploying or serving AI/ML models, running GPU-accelerated workloads (training, fine-tuning, inference), serving web endpoints, scheduling batch jobs, or scaling Python code to cloud containers with the Modal SDK. | 3 |
 | [agent-platforms-pi-agent](agent-platforms/agent-platforms-pi-agent.md) | Builds with and operates Pi, the minimal terminal coding harness. Use for installing Pi, configuring providers/models/settings/environment variables, creating Pi skills/extensions/packages/themes/prompt templates, embedding Pi through the SDK, integrating over RPC or JSON event streams, parsing sessions, running local models through the llama.cpp router, developing custom Pi providers and TUI components, or using ecosystem packages such as pi-subagents (delegation/orchestration), pi-mcp-adapter (MCP servers), pi-interview (interactive forms), and pi-web-access (web search, fetching, video understanding). | 5 |
-
-## apple
-
-| Skill | Description | Relations |
-|---|---|---:|
-| [apple-design](apple/apple-design.md) | Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources. | 6 |
 
 ## bioimaging
 
@@ -173,6 +166,7 @@ Generated from the skill headers. Edit the category Markdown files, then run `./
 
 | Skill | Description | Relations |
 |---|---|---:|
+| [design-apple](design/design-apple.md) | Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources. | 6 |
 | [design-brand-guardian](design/design-brand-guardian.md) | Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning | 6 |
 | [design-image-prompt-engineer](design/design-image-prompt-engineer.md) | Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools. | 5 |
 | [design-inclusive-visuals-specialist](design/design-inclusive-visuals-specialist.md) | Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video. | 8 |

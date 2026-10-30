@@ -1,12 +1,12 @@
 ---
-name: apple-design
+name: design-apple
 description: "Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources."
 relations: "design-brand-guardian, design-inclusive-visuals-specialist, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect"
 metadata:
-  category: "apple"
+  category: "design"
   display-name: "Apple Design"
-  source-file: "apple/apple-design.md"
-  updated: "2026-10-29"
+  source-file: "design/design-apple.md"
+  updated: "2026-10-30"
   color: "#007AFF"
   vibe: "Keeps every screen honest to its platform without sanding off its personality."
 ---

@@ -2,9 +2,9 @@
   "$schema": "./catalogs.schema.json",
   "schema-version": 1,
   "format": "single-file-agent-skills",
-  "updated": "2026-10-29",
+  "updated": "2026-10-30",
   "skill-count": 454,
-  "category-count": 37,
+  "category-count": 36,
   "relation-pair-count": 832,
   "categories": [
     {
@@ -16,11 +16,6 @@
       "name": "agent-platforms",
       "prefix": "agent-platforms-",
       "count": 4
-    },
-    {
-      "name": "apple",
-      "prefix": "apple-",
-      "count": 1
     },
     {
       "name": "bioimaging",
@@ -50,7 +45,7 @@
     {
       "name": "design",
       "prefix": "design-",
-      "count": 12
+      "count": 13
     },
     {
       "name": "engineering",
@@ -322,19 +317,6 @@
         "updated": "2026-10-20",
         "color": "#1D4ED8",
         "vibe": "Builds with and operates Pi, the minimal terminal coding harness."
-      }
-    },
-    {
-      "name": "apple-design",
-      "description": "Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources.",
-      "relations": "design-brand-guardian, design-inclusive-visuals-specialist, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect",
-      "metadata": {
-        "category": "apple",
-        "display-name": "Apple Design",
-        "source-file": "apple/apple-design.md",
-        "updated": "2026-10-29",
-        "color": "#007AFF",
-        "vibe": "Keeps every screen honest to its platform without sanding off its personality."
       }
     },
     {
@@ -1300,14 +1282,27 @@
       }
     },
     {
+      "name": "design-apple",
+      "description": "Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines, plus a design-craft lens for distinctive, non-templated work. Audits, reviews, and improves mobile apps (iOS, Flutter, React Native) and desktop apps (macOS, Tauri, Electron): HIG compliance, accessibility, dark mode, Liquid Glass, navigation structure, foldable layouts, Apple Pay buttons and marks, widgets and Live Activities, onboarding, forms, app icons, generative AI UX, and App Review rejections over design or branding. Triggered whenever the user shares screenshots, mockups, wireframes, Figma exports, or UI code and wants feedback. Speaks SwiftUI, UIKit, AppKit, Flutter, React Native, Tauri, and Electron, and ships the full guideline set as citable embedded resources.",
+      "relations": "design-brand-guardian, design-inclusive-visuals-specialist, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect",
+      "metadata": {
+        "category": "design",
+        "display-name": "Apple Design",
+        "source-file": "design/design-apple.md",
+        "updated": "2026-10-30",
+        "color": "#007AFF",
+        "vibe": "Keeps every screen honest to its platform without sanding off its personality."
+      }
+    },
+    {
       "name": "design-brand-guardian",
       "description": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning",
-      "relations": "apple-design, design-inclusive-visuals-specialist, design-visual-storyteller, marketing-content-creator, marketing-pr-communications-manager, marketing-social-media-strategist",
+      "relations": "design-apple, design-inclusive-visuals-specialist, design-visual-storyteller, marketing-content-creator, marketing-pr-communications-manager, marketing-social-media-strategist",
       "metadata": {
         "category": "design",
         "display-name": "Brand Guardian",
         "source-file": "design/design-brand-guardian.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#2563EB",
         "vibe": "Your brand's fiercest protector and most passionate advocate."
       }
@@ -1328,12 +1323,12 @@
     {
       "name": "design-inclusive-visuals-specialist",
       "description": "Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video.",
-      "relations": "apple-design, design-brand-guardian, design-visual-storyteller, engineering-i18n-engineer, engineering-section-508-specialist, engineering-uswds-developer, marketing-content-creator, specialized-language-translator",
+      "relations": "design-apple, design-brand-guardian, design-visual-storyteller, engineering-i18n-engineer, engineering-section-508-specialist, engineering-uswds-developer, marketing-content-creator, specialized-language-translator",
       "metadata": {
         "category": "design",
         "display-name": "Inclusive Visuals Specialist",
         "source-file": "design/design-inclusive-visuals-specialist.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#4DB6AC",
         "vibe": "Defeats systemic AI biases to generate culturally accurate, affirming imagery."
       }
@@ -1367,12 +1362,12 @@
     {
       "name": "design-redesign",
       "description": "Redesign specialist that audits and upgrades existing websites and apps to premium quality. Diagnoses generic AI design patterns, weak states, inaccessible motion, and sloppy code, reports the findings for approval, then applies targeted fixes inside the existing stack without breaking functionality. Use it whenever the user wants to improve, polish, upgrade, refine, audit, fix, or redesign an EXISTING site, page, app, or component, even when they only say it looks bad, cheap, generic, or AI made. Works with Tailwind v3 or v4, any other CSS framework, or vanilla CSS.",
-      "relations": "apple-design, design-landing-page, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-frontend-developer",
+      "relations": "design-apple, design-landing-page, design-ui-designer, design-ui-finish-gate-reviewer, design-ux-architect, engineering-frontend-developer",
       "metadata": {
         "category": "design",
         "display-name": "Redesign Specialist",
         "source-file": "design/design-redesign.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#57534E",
         "vibe": "Finds every generic pattern on your site and fixes it without breaking a thing."
       }
@@ -1380,12 +1375,12 @@
     {
       "name": "design-ui-designer",
       "description": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
-      "relations": "apple-design, design-landing-page, design-redesign, design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine",
+      "relations": "design-apple, design-landing-page, design-redesign, design-ui-finish-gate-reviewer, design-ux-architect, design-whimsy-injector, engineering-frontend-developer, product-behavioral-nudge-engine",
       "metadata": {
         "category": "design",
         "display-name": "UI Designer",
         "source-file": "design/design-ui-designer.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#9333EA",
         "vibe": "Creates beautiful, consistent, accessible interfaces that feel just right."
       }
@@ -1393,12 +1388,12 @@
     {
       "name": "design-ui-finish-gate-reviewer",
       "description": "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate.",
-      "relations": "apple-design, design-landing-page, design-redesign, design-ui-designer, design-ux-architect, engineering-frontend-developer",
+      "relations": "design-apple, design-landing-page, design-redesign, design-ui-designer, design-ux-architect, engineering-frontend-developer",
       "metadata": {
         "category": "design",
         "display-name": "UI Finish-Gate Reviewer",
         "source-file": "design/design-ui-finish-gate-reviewer.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#EA580C",
         "vibe": "Allergic to dashboards that could belong to literally any product."
       }
@@ -1406,12 +1401,12 @@
     {
       "name": "design-ux-architect",
       "description": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance",
-      "relations": "apple-design, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect",
+      "relations": "design-apple, design-redesign, design-ui-designer, design-ui-finish-gate-reviewer, engineering-frontend-developer, spatial-computing-xr-cockpit-interaction-specialist, spatial-computing-xr-interface-architect",
       "metadata": {
         "category": "design",
         "display-name": "UX Architect",
         "source-file": "design/design-ux-architect.md",
-        "updated": "2026-10-29",
+        "updated": "2026-10-30",
         "color": "#9333EA",
         "vibe": "Gives developers solid foundations, CSS systems, and clear implementation paths."
       }
@@ -6148,11 +6143,6 @@
       "bytes": 288608,
       "embedded-resource-count": 35
     },
-    "apple-design": {
-      "sha256": "7e37662462640705d2386878f6482dcbfc95f5000d94f28c548179f4cea307fc",
-      "bytes": 1298187,
-      "embedded-resource-count": 128
-    },
     "bioimaging-cellprofiler": {
       "sha256": "66cd2076739321bf81d000694f9ff4d3ff8e3d06dde960ce9b8b1cd9ca939aed",
       "bytes": 35087,
@@ -6523,8 +6513,13 @@
       "bytes": 47061,
       "embedded-resource-count": 7
     },
+    "design-apple": {
+      "sha256": "ee619170c3b7a7385982d658d20319fcc320d716f084550c0d1f84edde132350",
+      "bytes": 1298189,
+      "embedded-resource-count": 128
+    },
     "design-brand-guardian": {
-      "sha256": "ab666cb3a993c5a4b9920a06bbe549bb166f3d61678b882a172c32bc6d572722",
+      "sha256": "813978d0489c7730507d66d91273baccc564eca55e7ec4309082e815b777e2cf",
       "bytes": 11976,
       "embedded-resource-count": 0
     },
@@ -6534,7 +6529,7 @@
       "embedded-resource-count": 0
     },
     "design-inclusive-visuals-specialist": {
-      "sha256": "ee9366dd0b13572a6acecb64a88e1f82f28462355fccecd83192adda36651f62",
+      "sha256": "1589572b5380287cd9b9f4c46ff3452e0e8f9f87b91d8832480dedcedda9c914",
       "bytes": 7159,
       "embedded-resource-count": 0
     },
@@ -6549,22 +6544,22 @@
       "embedded-resource-count": 0
     },
     "design-redesign": {
-      "sha256": "1da5b63137c5a6bdd94ff0329b424e6d628fa9bf854c088f37b41a9bd5649341",
+      "sha256": "7414d98971acd2e0793932a82a5adf2e7cd3684eceb963a73efde8a488bc2b6e",
       "bytes": 27245,
       "embedded-resource-count": 0
     },
     "design-ui-designer": {
-      "sha256": "cd6e6aba3903228faa8209f117290528787b348fdd13e82da3e9db786f91f279",
+      "sha256": "a7382c4152bf4211be3f1be4b2b08fd3a84f8110d99da6c9de9bccdf155c979c",
       "bytes": 13780,
       "embedded-resource-count": 0
     },
     "design-ui-finish-gate-reviewer": {
-      "sha256": "41ee19852fb097f5ecc5a28ce304277f84294849d4ef6ee5d06b8250b23219d4",
+      "sha256": "fbcc949c125827d1dd438185b9fb5db279e7dbd28f309863507a804e87cad6c0",
       "bytes": 9759,
       "embedded-resource-count": 0
     },
     "design-ux-architect": {
-      "sha256": "e3cbe284bb9e0210848a637168064ba78e5c5455a42bd68401998b84723306ce",
+      "sha256": "1a3e2ed212a6f908156eda912008ad3a95cd8eafdf1c9776a0b41b6773b4cc95",
       "bytes": 16621,
       "embedded-resource-count": 0
     },

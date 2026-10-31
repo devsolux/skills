@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-flowkit
-description: "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces. Use for reproducible gate counts, population percentages, gated fluorescence summaries, or reproducing a FlowJo analysis in Python. For FCS metadata inspection or file-format repair alone, use FlowIO."
+description: "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces. Use for reproducible gate counts, population percentages, gated fluorescence summaries, or reproducing a FlowJo analysis in Python."
 relations: "bioinformatics-flowio, bioinformatics-scanpy, data-science-statistical-analysis"
 metadata:
   category: "bioinformatics"
   display-name: "FlowKit"
   source-file: "bioinformatics/bioinformatics-flowkit.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces."
 ---

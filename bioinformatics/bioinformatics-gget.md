@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-gget
-description: "Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF structures, G2P residue annotations, enrichment analysis, OpenTargets, COSMIC, CELLxGENE, and 8cube mouse specificity/expression data. Best for interactive exploration and simple queries. For batch processing or advanced BLAST use biopython; for multi-database Python workflows use bioservices."
+description: "Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF structures, G2P residue annotations, enrichment analysis, OpenTargets, COSMIC, CELLxGENE, and 8cube mouse specificity/expression data. Best for interactive exploration and simple queries."
 relations: "bioinformatics-biopython, bioinformatics-bioservices, bioinformatics-ontology-term-resolution, research-database-lookup"
 metadata:
   category: "bioinformatics"
   display-name: "gget"
   source-file: "bioinformatics/bioinformatics-gget.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Queries 20+ bioinformatics resources through CLI/Python."
 ---

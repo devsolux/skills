@@ -1,12 +1,12 @@
 ---
 name: proteomics-matchms
-description: "Processes, cleans, compares, and searches tandem mass spectra with matchms. Use for MS/MS file I/O, metadata harmonization, peak filtering, spectral similarity, library matching, score matrices, and molecular-similarity networks. Use pyopenms instead for LC-MS feature detection or proteomics pipelines."
+description: "Processes, cleans, compares, and searches tandem mass spectra with matchms. Use for MS/MS file I/O, metadata harmonization, peak filtering, spectral similarity, library matching, score matrices, and molecular-similarity networks."
 relations: "cheminformatics-nmrglue, physics-uncertainty-and-units, proteomics-pyopenms, regulatory-analytical-method-validation, systems-biology-pathway-enrichment"
 metadata:
   category: "proteomics"
   display-name: "Matchms"
   source-file: "proteomics/proteomics-matchms.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0369A1"
   vibe: "Processes, cleans, compares, and searches tandem mass spectra with matchms."
 ---

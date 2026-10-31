@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-anndata
-description: "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census."
+description: "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill"
 relations: "bioinformatics-cellxgene-census, bioinformatics-lamindb, bioinformatics-ontology-term-resolution, bioinformatics-scanpy, bioinformatics-scvelo, bioinformatics-scvi-tools, data-science-dask, data-science-datalad, data-science-polars, data-science-zarr-python"
 metadata:
   category: "bioinformatics"
   display-name: "AnnData"
   source-file: "bioinformatics/bioinformatics-anndata.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem."
 ---

@@ -1,12 +1,12 @@
 ---
 name: dsgvo-impressum-dse
-description: "Impressum and Datenschutzerklärung specialist under German law: mandatory Impressum per § 5 DDG for every entity type and § 18 MStV, privacy policy per Art. 13/14 DSGVO with every mandatory element, placement and reachability rules, and a consistency check between the Datenschutzerklärung, the cookie banner and what the site actually loads. Use whenever the user needs to draft, review or fix an Impressum, Datenschutzerklärung, legal notice or legal-links section, or asks which information a German website must show. Delivers German drafting skeletons; the audit of tracking and consent itself lives in dsgvo-website-audit."
+description: "Impressum and Datenschutzerklärung specialist under German law: mandatory Impressum per § 5 DDG for every entity type and § 18 MStV, privacy policy per Art. 13/14 DSGVO with every mandatory element, placement and reachability rules, and a consistency check between the Datenschutzerklärung, the cookie banner and what the site actually loads. Use whenever the user needs to draft, review or fix an Impressum, Datenschutzerklärung, legal notice or legal-links section, or asks which information a German website must show. Delivers German drafting skeletons."
 relations: "design-landing-page, dsgvo-agb, dsgvo-bfsg-accessibility, dsgvo-website-audit"
 metadata:
   category: "dsgvo"
   display-name: "Impressum & Datenschutzerklärung"
   source-file: "dsgvo/dsgvo-impressum-dse.md"
-  updated: "2026-10-30"
+  updated: "2026-10-31"
   color: "#1D4ED8"
   vibe: "What the site actually does, in the words the law requires."
 ---

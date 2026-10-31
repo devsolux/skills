@@ -1,12 +1,12 @@
 ---
 name: cheminformatics-datamol
-description: "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects. For advanced control or custom parameters, use rdkit directly."
+description: "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects."
 relations: "cheminformatics-medchem, cheminformatics-molfeat, cheminformatics-rdkit"
 metadata:
   category: "cheminformatics"
   display-name: "Datamol Cheminformatics Skill"
   source-file: "cheminformatics/cheminformatics-datamol.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#BE123C"
   vibe: "Pythonic wrapper around RDKit with simplified interface and sensible defaults."
 ---

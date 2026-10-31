@@ -1,12 +1,12 @@
 ---
 name: physics-cirq
-description: "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise modeling, and low-level circuit design. For IBM hardware use qiskit; for quantum ML with autodiff use pennylane; for physics simulations use qutip."
+description: "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise modeling, and low-level circuit design."
 relations: "physics-pennylane, physics-qiskit, physics-qutip"
 metadata:
   category: "physics"
   display-name: "Cirq - Quantum Computing with Python"
   source-file: "physics/physics-cirq.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#1D4ED8"
   vibe: "Google quantum computing framework."
 ---

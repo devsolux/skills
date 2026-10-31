@@ -1,12 +1,12 @@
 ---
 name: data-science-matplotlib
-description: "Creates and customizes scientific plots with Matplotlib. Used for fine-grained control over plot elements, novel plot types, and scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization."
+description: "Creates and customizes scientific plots with Matplotlib. Used for fine-grained control over plot elements, novel plot types, and scientific workflows. Export to PNG/PDF/SVG for publication."
 relations: "data-science-matlab, data-science-scientific-visualization, data-science-seaborn"
 metadata:
   category: "data-science"
   display-name: "Matplotlib"
   source-file: "data-science/data-science-matplotlib.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0369A1"
   vibe: "Creates and customizes scientific plots with Matplotlib."
 ---

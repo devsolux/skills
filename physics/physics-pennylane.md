@@ -1,12 +1,12 @@
 ---
 name: physics-pennylane
-description: "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms, quantum machine learning, simulator validation, and moving validated circuits to provider plugins. For hardware-specific compilation use qiskit or cirq; for open-system dynamics use qutip."
+description: "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms, quantum machine learning, simulator validation, and moving validated circuits to provider plugins."
 relations: "physics-cirq, physics-qiskit, physics-qutip"
 metadata:
   category: "physics"
   display-name: "PennyLane"
   source-file: "physics/physics-pennylane.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#1D4ED8"
   vibe: "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows."
 ---

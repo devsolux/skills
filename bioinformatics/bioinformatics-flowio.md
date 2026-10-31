@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-flowio
-description: "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. Use for low-level FCS metadata and channel inspection, NumPy event extraction, multi-dataset files, table export, and FCS 3.1 creation; use FlowKit for compensation, cytometry transforms, gating, or FlowJo workspaces."
+description: "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. Use for low-level FCS metadata and channel inspection, NumPy event extraction, multi-dataset files, table export, and FCS 3.1 creation."
 relations: "bioinformatics-flowkit, bioinformatics-scanpy, data-science-statistical-analysis"
 metadata:
   category: "bioinformatics"
   display-name: "FlowIO"
   source-file: "bioinformatics/bioinformatics-flowio.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO."
 ---

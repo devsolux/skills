@@ -1,12 +1,12 @@
 ---
 name: science-communication-generate-image
-description: "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images. For flowcharts, circuits, pathways, and other technical diagrams, use the scientific-schematics skill instead."
+description: "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images."
 relations: "design-image-prompt-engineer, science-communication-infographics, science-communication-latex-posters, science-communication-scientific-schematics, science-communication-scientific-slides"
 metadata:
   category: "science-communication"
   display-name: "Generate Image"
   source-file: "science-communication/science-communication-generate-image.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0F766E"
   vibe: "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow)."
 ---

@@ -1,12 +1,12 @@
 ---
 name: lab-automation-opentrons-integration
-description: "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. Use for robot-specific liquid handling, deck and labware setup, pipettes, modules, runtime parameters, liquid classes, and Opentrons App analysis. Use pylabrobot instead when one workflow must support multiple robot vendors."
+description: "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. Use for robot-specific liquid handling, deck and labware setup, pipettes, modules, runtime parameters, liquid classes, and Opentrons App analysis."
 relations: "lab-automation-protocolsio-integration, lab-automation-pylabrobot"
 metadata:
   category: "lab-automation"
   display-name: "Opentrons Integration"
   source-file: "lab-automation/lab-automation-opentrons-integration.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#BE123C"
   vibe: "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots."
 ---

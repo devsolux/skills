@@ -1,12 +1,12 @@
 ---
 name: research-statistical-power
-description: "Calculates sample sizes and statistical power for study planning. Applies when someone asks \"how many subjects/samples/replicates do I need\", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size for a grant, IRB protocol, or pre-registration. Covers closed-form power for t-tests, ANOVA, proportions, correlations, chi-square, and regression, plus simulation-based (Monte Carlo) power for complex designs — logistic/Poisson regression, mixed models, cluster-randomized trials, survival, and interactions. Also handles requests that only mention an effect size, alpha, or \"80% power\" without saying \"power analysis\" explicitly. For laying out the study (randomization, blocking, factorial/DOE, crossover, sequential designs) use experimental-design; for analyzing data already collected and reporting it use statistical-analysis."
+description: "Calculates sample sizes and statistical power for study planning. Applies when someone asks \"how many subjects/samples/replicates do I need\", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size for a grant, IRB protocol, or pre-registration. Covers closed-form power for t-tests, ANOVA, proportions, correlations, chi-square, and regression, plus simulation-based (Monte Carlo) power for complex designs — logistic/Poisson regression, mixed models, cluster-randomized trials, survival, and interactions. Also handles requests that only mention an effect size, alpha, or \"80% power\" without saying \"power analysis\" explicitly."
 relations: "academic-statistician, data-science-statistical-analysis, data-science-statsmodels, machine-learning-pymc, preclinical-relsa-severity-assessment, research-experimental-design, research-hypothesis-generation"
 metadata:
   category: "research"
   display-name: "Statistical Power & Sample Size"
   source-file: "research/research-statistical-power.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#A21CAF"
   vibe: "Calculates sample sizes and statistical power for study planning."
 ---

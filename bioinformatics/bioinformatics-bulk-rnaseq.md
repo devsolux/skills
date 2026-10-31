@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-bulk-rnaseq
-description: "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. Covers nf-core/rnaseq and standalone quantification, biological replication, strandedness, reference provenance, validated count assembly and a PyDESeq2 handoff. Use for FASTQ-to-counts analysis, nf-core/rnaseq configuration, STAR/Salmon quantification, or building a counts matrix for DESeq2. For single-cell data use scanpy; for statistical fitting alone use pydeseq2."
+description: "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. Covers nf-core/rnaseq and standalone quantification, biological replication, strandedness, reference provenance, validated count assembly and a PyDESeq2 handoff. Use for FASTQ-to-counts analysis, nf-core/rnaseq configuration, STAR/Salmon quantification, or building a counts matrix for DESeq2."
 relations: "bioinformatics-deeptools, bioinformatics-pydeseq2, bioinformatics-scanpy, data-science-statistical-analysis, systems-biology-pathway-enrichment"
 metadata:
   category: "bioinformatics"
   display-name: "Bulk RNA-seq"
   source-file: "bioinformatics/bioinformatics-bulk-rnaseq.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression."
 ---

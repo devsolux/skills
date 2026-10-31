@@ -2,7 +2,7 @@
   "$schema": "./catalogs.schema.json",
   "schema-version": 1,
   "format": "single-file-agent-skills",
-  "updated": "2026-10-30",
+  "updated": "2026-10-31",
   "skill-count": 462,
   "category-count": 37,
   "relation-pair-count": 852,
@@ -352,13 +352,13 @@
     },
     {
       "name": "bioimaging-histolab",
-      "description": "Extracts and preprocesses whole-slide histology image tiles with Histolab. Use for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E stain normalization, and tile dataset preparation. For multiplexed imaging or deep learning inference pipelines, use pathml.",
+      "description": "Extracts and preprocesses whole-slide histology image tiles with Histolab. Use for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E stain normalization, and tile dataset preparation.",
       "relations": "bioimaging-cellprofiler, bioimaging-deepspot-m, bioimaging-omero-integration, bioimaging-pathml",
       "metadata": {
         "category": "bioimaging",
         "display-name": "Histolab",
         "source-file": "bioimaging/bioimaging-histolab.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#7C3AED",
         "vibe": "Extracts and preprocesses whole-slide histology image tiles with Histolab."
       }
@@ -430,13 +430,13 @@
     },
     {
       "name": "bioinformatics-anndata",
-      "description": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census.",
+      "description": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill",
       "relations": "bioinformatics-cellxgene-census, bioinformatics-lamindb, bioinformatics-ontology-term-resolution, bioinformatics-scanpy, bioinformatics-scvelo, bioinformatics-scvi-tools, data-science-dask, data-science-datalad, data-science-polars, data-science-zarr-python",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "AnnData",
         "source-file": "bioinformatics/bioinformatics-anndata.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem."
       }
@@ -469,26 +469,26 @@
     },
     {
       "name": "bioinformatics-bulk-rnaseq",
-      "description": "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. Covers nf-core/rnaseq and standalone quantification, biological replication, strandedness, reference provenance, validated count assembly and a PyDESeq2 handoff. Use for FASTQ-to-counts analysis, nf-core/rnaseq configuration, STAR/Salmon quantification, or building a counts matrix for DESeq2. For single-cell data use scanpy; for statistical fitting alone use pydeseq2.",
+      "description": "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression. Covers nf-core/rnaseq and standalone quantification, biological replication, strandedness, reference provenance, validated count assembly and a PyDESeq2 handoff. Use for FASTQ-to-counts analysis, nf-core/rnaseq configuration, STAR/Salmon quantification, or building a counts matrix for DESeq2.",
       "relations": "bioinformatics-deeptools, bioinformatics-pydeseq2, bioinformatics-scanpy, data-science-statistical-analysis, systems-biology-pathway-enrichment",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "Bulk RNA-seq",
         "source-file": "bioinformatics/bioinformatics-bulk-rnaseq.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression."
       }
     },
     {
       "name": "bioinformatics-cellxgene-census",
-      "description": "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. Use when you need population-scale cell metadata, gene expression slices, Census summary counts, source H5AD URIs/downloads, embeddings, spatial Census data, or reference atlas comparisons across organisms, tissues, diseases, assays, and cell types. For analyzing your own local single-cell data use scanpy, anndata, or scvi-tools.",
+      "description": "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. Use when you need population-scale cell metadata, gene expression slices, Census summary counts, source H5AD URIs/downloads, embeddings, spatial Census data, or reference atlas comparisons across organisms, tissues, diseases, assays, and cell types.",
       "relations": "bioinformatics-anndata, bioinformatics-scanpy, bioinformatics-scvelo, bioinformatics-scvi-tools",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "CZ CELLxGENE Census",
         "source-file": "bioinformatics/bioinformatics-cellxgene-census.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data."
       }
@@ -547,26 +547,26 @@
     },
     {
       "name": "bioinformatics-flowio",
-      "description": "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. Use for low-level FCS metadata and channel inspection, NumPy event extraction, multi-dataset files, table export, and FCS 3.1 creation; use FlowKit for compensation, cytometry transforms, gating, or FlowJo workspaces.",
+      "description": "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO. Use for low-level FCS metadata and channel inspection, NumPy event extraction, multi-dataset files, table export, and FCS 3.1 creation.",
       "relations": "bioinformatics-flowkit, bioinformatics-scanpy, data-science-statistical-analysis",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "FlowIO",
         "source-file": "bioinformatics/bioinformatics-flowio.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO."
       }
     },
     {
       "name": "bioinformatics-flowkit",
-      "description": "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces. Use for reproducible gate counts, population percentages, gated fluorescence summaries, or reproducing a FlowJo analysis in Python. For FCS metadata inspection or file-format repair alone, use FlowIO.",
+      "description": "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces. Use for reproducible gate counts, population percentages, gated fluorescence summaries, or reproducing a FlowJo analysis in Python.",
       "relations": "bioinformatics-flowio, bioinformatics-scanpy, data-science-statistical-analysis",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "FlowKit",
         "source-file": "bioinformatics/bioinformatics-flowkit.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML strategies, and supported FlowJo 10 workspaces."
       }
@@ -612,13 +612,13 @@
     },
     {
       "name": "bioinformatics-gget",
-      "description": "Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF structures, G2P residue annotations, enrichment analysis, OpenTargets, COSMIC, CELLxGENE, and 8cube mouse specificity/expression data. Best for interactive exploration and simple queries. For batch processing or advanced BLAST use biopython; for multi-database Python workflows use bioservices.",
+      "description": "Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF structures, G2P residue annotations, enrichment analysis, OpenTargets, COSMIC, CELLxGENE, and 8cube mouse specificity/expression data. Best for interactive exploration and simple queries.",
       "relations": "bioinformatics-biopython, bioinformatics-bioservices, bioinformatics-ontology-term-resolution, research-database-lookup",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "gget",
         "source-file": "bioinformatics/bioinformatics-gget.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Queries 20+ bioinformatics resources through CLI/Python."
       }
@@ -820,13 +820,13 @@
     },
     {
       "name": "bioinformatics-scanpy",
-      "description": "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad. Applies to established exploratory scRNA-seq workflows with explicit count and expression provenance; complementary skills cover scvi-tools models and AnnData format details.",
+      "description": "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad. Applies to established exploratory scRNA-seq workflows with explicit count and expression provenance.",
       "relations": "bioimaging-deepspot-m, bioinformatics-anndata, bioinformatics-bulk-rnaseq, bioinformatics-cellxgene-census, bioinformatics-flowio, bioinformatics-flowkit, bioinformatics-scvelo, bioinformatics-scvi-tools, bioinformatics-waypoint-bio, data-science-statistical-analysis, systems-biology-arboreto, systems-biology-pathway-enrichment",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "Scanpy: Single-Cell Analysis",
         "source-file": "bioinformatics/bioinformatics-scanpy.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad."
       }
@@ -859,13 +859,13 @@
     },
     {
       "name": "bioinformatics-scvi-tools",
-      "description": "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression. Use for generative modeling, reference mapping, multimodal analysis, or model-based uncertainty; use scanpy for standard preprocessing and exploratory analysis.",
+      "description": "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression. Use for generative modeling, reference mapping, multimodal analysis, or model-based uncertainty.",
       "relations": "bioinformatics-anndata, bioinformatics-cellxgene-census, bioinformatics-scanpy, bioinformatics-scvelo",
       "metadata": {
         "category": "bioinformatics",
         "display-name": "scvi-tools",
         "source-file": "bioinformatics/bioinformatics-scvi-tools.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#B45309",
         "vibe": "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression."
       }
@@ -898,13 +898,13 @@
     },
     {
       "name": "cheminformatics-datamol",
-      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects. For advanced control or custom parameters, use rdkit directly.",
+      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects.",
       "relations": "cheminformatics-medchem, cheminformatics-molfeat, cheminformatics-rdkit",
       "metadata": {
         "category": "cheminformatics",
         "display-name": "Datamol Cheminformatics Skill",
         "source-file": "cheminformatics/cheminformatics-datamol.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#BE123C",
         "vibe": "Pythonic wrapper around RDKit with simplified interface and sensible defaults."
       }
@@ -989,13 +989,13 @@
     },
     {
       "name": "cheminformatics-rdkit",
-      "description": "Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. For standard workflows with simpler interface, use datamol (wrapper around RDKit). Use rdkit for advanced control, custom sanitization, specialized algorithms.",
+      "description": "Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. Use rdkit for advanced control, custom sanitization, specialized algorithms.",
       "relations": "cheminformatics-datamol, cheminformatics-deepchem, cheminformatics-diffdock, cheminformatics-medchem, cheminformatics-molfeat, cheminformatics-pytdc, cheminformatics-torchdrug, materials-chemistry-rowan, protein-design-tamarind",
       "metadata": {
         "category": "cheminformatics",
         "display-name": "RDKit Cheminformatics Toolkit",
         "source-file": "cheminformatics/cheminformatics-rdkit.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#BE123C",
         "vibe": "Cheminformatics toolkit for fine-grained molecular control."
       }
@@ -1145,13 +1145,13 @@
     },
     {
       "name": "data-science-matplotlib",
-      "description": "Creates and customizes scientific plots with Matplotlib. Used for fine-grained control over plot elements, novel plot types, and scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization.",
+      "description": "Creates and customizes scientific plots with Matplotlib. Used for fine-grained control over plot elements, novel plot types, and scientific workflows. Export to PNG/PDF/SVG for publication.",
       "relations": "data-science-matlab, data-science-scientific-visualization, data-science-seaborn",
       "metadata": {
         "category": "data-science",
         "display-name": "Matplotlib",
         "source-file": "data-science/data-science-matplotlib.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0369A1",
         "vibe": "Creates and customizes scientific plots with Matplotlib."
       }
@@ -1223,26 +1223,26 @@
     },
     {
       "name": "data-science-statistical-analysis",
-      "description": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods. For low-level model APIs, see the statsmodels and pymc skills.",
+      "description": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods.",
       "relations": "academic-statistician, bioinformatics-bulk-rnaseq, bioinformatics-deeptools, bioinformatics-flowio, bioinformatics-flowkit, bioinformatics-phylogenetics, bioinformatics-pydeseq2, bioinformatics-qiime2-amplicon, bioinformatics-scanpy, bioinformatics-scikit-bio, clinical-research-scikit-survival, data-science-exploratory-data-analysis, data-science-scientific-visualization, data-science-statsmodels, healthcare-ai-pyhealth, machine-learning-pymc, machine-learning-scikit-learn, machine-learning-shap, machine-learning-umap-learn, preclinical-relsa-severity-assessment, research-experimental-design, research-statistical-power, systems-biology-pathway-enrichment",
       "metadata": {
         "category": "data-science",
         "display-name": "Statistical Analysis",
         "source-file": "data-science/data-science-statistical-analysis.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0369A1",
         "vibe": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting."
       }
     },
     {
       "name": "data-science-statsmodels",
-      "description": "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects, model comparison and time series forecasting with explicit design and uncertainty checks. Used for econometrics and statistical modeling; for guided test selection with APA reporting, see statistical-analysis.",
+      "description": "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects, model comparison and time series forecasting with explicit design and uncertainty checks. Used for econometrics and statistical modeling.",
       "relations": "data-science-statistical-analysis, machine-learning-aeon, machine-learning-pymc, machine-learning-timesfm-forecasting, preclinical-relsa-severity-assessment, research-experimental-design, research-statistical-power",
       "metadata": {
         "category": "data-science",
         "display-name": "Statsmodels: Statistical Modeling and Econometrics",
         "source-file": "data-science/data-science-statsmodels.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0369A1",
         "vibe": "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX."
       }
@@ -1457,13 +1457,13 @@
     },
     {
       "name": "dsgvo-agb",
-      "description": "AGB reviewer for non-SaaS businesses under German law: general terms for classic commerce, online shops and retail, trades, agencies and service companies — AGB-Kontrolle per §§ 305-310 BGB, consumer-protection duties where customers are Verbraucher (Button-Lösung § 312j BGB, Widerrufsbelehrung §§ 355-357 BGB, price display per PAngV), delivery, Eigentumsvorbehalt, Gewährleistung and liability clauses, and payment terms including optional Paddle/Stripe/PayPal provider notes. Use whenever the user shares or drafts AGB, shop terms, Lieferbedingungen or service terms for a non-SaaS business. For SaaS and subscription-software terms use the companion skill dsgvo-agb-saas.",
+      "description": "AGB reviewer for non-SaaS businesses under German law: general terms for classic commerce, online shops and retail, trades, agencies and service companies — AGB-Kontrolle per §§ 305-310 BGB, consumer-protection duties where customers are Verbraucher (Button-Lösung § 312j BGB, Widerrufsbelehrung §§ 355-357 BGB, price display per PAngV), delivery, Eigentumsvorbehalt, Gewährleistung and liability clauses, and payment terms including optional Paddle/Stripe/PayPal provider notes. Use whenever the user shares or drafts AGB, shop terms, Lieferbedingungen or service terms for a non-SaaS business.",
       "relations": "dsgvo-agb-saas, dsgvo-avv-vendors, dsgvo-impressum-dse, support-legal-compliance-checker",
       "metadata": {
         "category": "dsgvo",
         "display-name": "AGB (Allgemeine Geschäftsbedingungen)",
         "source-file": "dsgvo/dsgvo-agb.md",
-        "updated": "2026-10-30",
+        "updated": "2026-10-31",
         "color": "#4338CA",
         "vibe": "Terms that match how the business actually delivers, checked clause by clause."
       }
@@ -1535,26 +1535,26 @@
     },
     {
       "name": "dsgvo-impressum-dse",
-      "description": "Impressum and Datenschutzerklärung specialist under German law: mandatory Impressum per § 5 DDG for every entity type and § 18 MStV, privacy policy per Art. 13/14 DSGVO with every mandatory element, placement and reachability rules, and a consistency check between the Datenschutzerklärung, the cookie banner and what the site actually loads. Use whenever the user needs to draft, review or fix an Impressum, Datenschutzerklärung, legal notice or legal-links section, or asks which information a German website must show. Delivers German drafting skeletons; the audit of tracking and consent itself lives in dsgvo-website-audit.",
+      "description": "Impressum and Datenschutzerklärung specialist under German law: mandatory Impressum per § 5 DDG for every entity type and § 18 MStV, privacy policy per Art. 13/14 DSGVO with every mandatory element, placement and reachability rules, and a consistency check between the Datenschutzerklärung, the cookie banner and what the site actually loads. Use whenever the user needs to draft, review or fix an Impressum, Datenschutzerklärung, legal notice or legal-links section, or asks which information a German website must show. Delivers German drafting skeletons.",
       "relations": "design-landing-page, dsgvo-agb, dsgvo-bfsg-accessibility, dsgvo-website-audit",
       "metadata": {
         "category": "dsgvo",
         "display-name": "Impressum & Datenschutzerklärung",
         "source-file": "dsgvo/dsgvo-impressum-dse.md",
-        "updated": "2026-10-30",
+        "updated": "2026-10-31",
         "color": "#1D4ED8",
         "vibe": "What the site actually does, in the words the law requires."
       }
     },
     {
       "name": "dsgvo-website-audit",
-      "description": "Website and web-app privacy auditor for German law: cookie consent under § 25 TDDDG, tracking inventory (GTM, pixels, embeds, AI APIs), consent gating before any non-essential storage, consent withdrawal UX per Art. 7(3) DSGVO, Google Consent Mode v2 and TCF pitfalls, server-side tracking review. Use whenever the user shares a site, URL, HAR or frontend code and asks whether it is legally OK or abmahnsicher, mentions Cookie-Banner, Consent, Tracking or Datenschutz, or adds a third-party service to a web property. Produces a norm-cited findings report and cookie-banner texts; pairs with dsgvo-impressum-dse for the policy documents.",
+      "description": "Website and web-app privacy auditor for German law: cookie consent under § 25 TDDDG, tracking inventory (GTM, pixels, embeds, AI APIs), consent gating before any non-essential storage, consent withdrawal UX per Art. 7(3) DSGVO, Google Consent Mode v2 and TCF pitfalls, server-side tracking review. Use whenever the user shares a site, URL, HAR or frontend code and asks whether it is legally OK or abmahnsicher, mentions Cookie-Banner, Consent, Tracking or Datenschutz, or adds a third-party service to a web property. Produces a norm-cited findings report and cookie-banner texts.",
       "relations": "dsgvo-codebase-audit, dsgvo-impressum-dse, engineering-frontend-developer, paid-media-tracking-specialist",
       "metadata": {
         "category": "dsgvo",
         "display-name": "Website DSGVO Audit",
         "source-file": "dsgvo/dsgvo-website-audit.md",
-        "updated": "2026-10-30",
+        "updated": "2026-10-31",
         "color": "#0F766E",
         "vibe": "Nothing loads before consent, and every finding cites its norm."
       }
@@ -1639,13 +1639,13 @@
     },
     {
       "name": "engineering-backend-architect-with-memory",
-      "description": "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes. Use only when a memory service is explicitly configured and authorized; it is a variant of engineering-backend-architect, not a required dependency.",
+      "description": "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes. Use only when a memory service is explicitly configured and authorized.",
       "relations": "engineering-backend-architect, specialized-mcp-builder",
       "metadata": {
         "category": "engineering",
         "display-name": "Backend Architect with Memory (Optional Example)",
         "source-file": "engineering/engineering-backend-architect-with-memory.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#2563EB",
         "vibe": "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes."
       }
@@ -3173,13 +3173,13 @@
     },
     {
       "name": "lab-automation-opentrons-integration",
-      "description": "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. Use for robot-specific liquid handling, deck and labware setup, pipettes, modules, runtime parameters, liquid classes, and Opentrons App analysis. Use pylabrobot instead when one workflow must support multiple robot vendors.",
+      "description": "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots. Use for robot-specific liquid handling, deck and labware setup, pipettes, modules, runtime parameters, liquid classes, and Opentrons App analysis.",
       "relations": "lab-automation-protocolsio-integration, lab-automation-pylabrobot",
       "metadata": {
         "category": "lab-automation",
         "display-name": "Opentrons Integration",
         "source-file": "lab-automation/lab-automation-opentrons-integration.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#BE123C",
         "vibe": "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots."
       }
@@ -4057,26 +4057,26 @@
     },
     {
       "name": "physics-cirq",
-      "description": "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise modeling, and low-level circuit design. For IBM hardware use qiskit; for quantum ML with autodiff use pennylane; for physics simulations use qutip.",
+      "description": "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise modeling, and low-level circuit design.",
       "relations": "physics-pennylane, physics-qiskit, physics-qutip",
       "metadata": {
         "category": "physics",
         "display-name": "Cirq - Quantum Computing with Python",
         "source-file": "physics/physics-cirq.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#1D4ED8",
         "vibe": "Google quantum computing framework."
       }
     },
     {
       "name": "physics-pennylane",
-      "description": "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms, quantum machine learning, simulator validation, and moving validated circuits to provider plugins. For hardware-specific compilation use qiskit or cirq; for open-system dynamics use qutip.",
+      "description": "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms, quantum machine learning, simulator validation, and moving validated circuits to provider plugins.",
       "relations": "physics-cirq, physics-qiskit, physics-qutip",
       "metadata": {
         "category": "physics",
         "display-name": "PennyLane",
         "source-file": "physics/physics-pennylane.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#1D4ED8",
         "vibe": "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows."
       }
@@ -4369,26 +4369,26 @@
     },
     {
       "name": "proteomics-matchms",
-      "description": "Processes, cleans, compares, and searches tandem mass spectra with matchms. Use for MS/MS file I/O, metadata harmonization, peak filtering, spectral similarity, library matching, score matrices, and molecular-similarity networks. Use pyopenms instead for LC-MS feature detection or proteomics pipelines.",
+      "description": "Processes, cleans, compares, and searches tandem mass spectra with matchms. Use for MS/MS file I/O, metadata harmonization, peak filtering, spectral similarity, library matching, score matrices, and molecular-similarity networks.",
       "relations": "cheminformatics-nmrglue, physics-uncertainty-and-units, proteomics-pyopenms, regulatory-analytical-method-validation, systems-biology-pathway-enrichment",
       "metadata": {
         "category": "proteomics",
         "display-name": "Matchms",
         "source-file": "proteomics/proteomics-matchms.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0369A1",
         "vibe": "Processes, cleans, compares, and searches tandem mass spectra with matchms."
       }
     },
     {
       "name": "proteomics-pyopenms",
-      "description": "Processes mass spectrometry data with pyOpenMS. Supports proteomics and metabolomics workflows—feature detection, peptide/protein identification, label-free quantification, adduct/accurate-mass annotation, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms. For simple spectral comparison and small-molecule library matching use matchms.",
+      "description": "Processes mass spectrometry data with pyOpenMS. Supports proteomics and metabolomics workflows—feature detection, peptide/protein identification, label-free quantification, adduct/accurate-mass annotation, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms.",
       "relations": "proteomics-matchms, systems-biology-pathway-enrichment",
       "metadata": {
         "category": "proteomics",
         "display-name": "PyOpenMS",
         "source-file": "proteomics/proteomics-pyopenms.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0369A1",
         "vibe": "Processes mass spectrometry data with pyOpenMS."
       }
@@ -4486,13 +4486,13 @@
     },
     {
       "name": "research-experimental-design",
-      "description": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, mentions randomization, blocking, stratification, controls, factorial or fractional-factorial designs, design of experiments (DOE), screening many factors, response-surface optimization, crossover or repeated-measures or split-plot designs, cluster/group randomization, Latin squares, plate layouts, batch/run-order effects, replication vs. pseudoreplication, or sequential/adaptive/group-sequential designs. Trigger even for informal phrasings like \"how should I set up this experiment\", \"how do I avoid confounding\", \"what's the best way to test these 6 factors\", or \"assign these mice to conditions\". For computing the sample size or power once the design is chosen, use statistical-power; for analyzing data already collected, use statistical-analysis.",
+      "description": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, mentions randomization, blocking, stratification, controls, factorial or fractional-factorial designs, design of experiments (DOE), screening many factors, response-surface optimization, crossover or repeated-measures or split-plot designs, cluster/group randomization, Latin squares, plate layouts, batch/run-order effects, replication vs. pseudoreplication, or sequential/adaptive/group-sequential designs. Trigger even for informal phrasings like \"how should I set up this experiment\", \"how do I avoid confounding\", \"what's the best way to test these 6 factors\", or \"assign these mice to conditions\".",
       "relations": "academic-statistician, data-science-statistical-analysis, data-science-statsmodels, machine-learning-pymc, preclinical-relsa-severity-assessment, product-manager, project-management-experiment-tracker, research-grants, research-hypothesis-generation, research-statistical-power, specialized-grant-writer",
       "metadata": {
         "category": "research",
         "display-name": "Experimental Design",
         "source-file": "research/research-experimental-design.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#A21CAF",
         "vibe": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable."
       }
@@ -4616,13 +4616,13 @@
     },
     {
       "name": "research-statistical-power",
-      "description": "Calculates sample sizes and statistical power for study planning. Applies when someone asks \"how many subjects/samples/replicates do I need\", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size for a grant, IRB protocol, or pre-registration. Covers closed-form power for t-tests, ANOVA, proportions, correlations, chi-square, and regression, plus simulation-based (Monte Carlo) power for complex designs — logistic/Poisson regression, mixed models, cluster-randomized trials, survival, and interactions. Also handles requests that only mention an effect size, alpha, or \"80% power\" without saying \"power analysis\" explicitly. For laying out the study (randomization, blocking, factorial/DOE, crossover, sequential designs) use experimental-design; for analyzing data already collected and reporting it use statistical-analysis.",
+      "description": "Calculates sample sizes and statistical power for study planning. Applies when someone asks \"how many subjects/samples/replicates do I need\", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size for a grant, IRB protocol, or pre-registration. Covers closed-form power for t-tests, ANOVA, proportions, correlations, chi-square, and regression, plus simulation-based (Monte Carlo) power for complex designs — logistic/Poisson regression, mixed models, cluster-randomized trials, survival, and interactions. Also handles requests that only mention an effect size, alpha, or \"80% power\" without saying \"power analysis\" explicitly.",
       "relations": "academic-statistician, data-science-statistical-analysis, data-science-statsmodels, machine-learning-pymc, preclinical-relsa-severity-assessment, research-experimental-design, research-hypothesis-generation",
       "metadata": {
         "category": "research",
         "display-name": "Statistical Power & Sample Size",
         "source-file": "research/research-statistical-power.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#A21CAF",
         "vibe": "Calculates sample sizes and statistical power for study planning."
       }
@@ -4798,13 +4798,13 @@
     },
     {
       "name": "science-communication-generate-image",
-      "description": "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images. For flowcharts, circuits, pathways, and other technical diagrams, use the scientific-schematics skill instead.",
+      "description": "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images.",
       "relations": "design-image-prompt-engineer, science-communication-infographics, science-communication-latex-posters, science-communication-scientific-schematics, science-communication-scientific-slides",
       "metadata": {
         "category": "science-communication",
         "display-name": "Generate Image",
         "source-file": "science-communication/science-communication-generate-image.md",
-        "updated": "2026-10-20",
+        "updated": "2026-10-31",
         "color": "#0F766E",
         "vibe": "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow)."
       }
@@ -6263,8 +6263,8 @@
       "embedded-resource-count": 2
     },
     "bioimaging-histolab": {
-      "sha256": "38a351482db0e11dee51dcb1c0cc6736bd310b24bb55cf0a47d9d13a36ce8408",
-      "bytes": 52403,
+      "sha256": "01b9aa42a1acebd21d5546def9dca6a6e32da21f66c4f17a4a2181a5b39ffaef",
+      "bytes": 52329,
       "embedded-resource-count": 7
     },
     "bioimaging-imaging-data-commons": {
@@ -6293,8 +6293,8 @@
       "embedded-resource-count": 7
     },
     "bioinformatics-anndata": {
-      "sha256": "e9862cf84a5c7a97a782dbc1f9e0e0d509e55784b0fdb5a828e8ad9aad5b9430",
-      "bytes": 86649,
+      "sha256": "d808221a3f47a964ba991e586a8b1aba39630c4e5da0c5e5effd03117dead624",
+      "bytes": 86520,
       "embedded-resource-count": 5
     },
     "bioinformatics-biopython": {
@@ -6308,13 +6308,13 @@
       "embedded-resource-count": 7
     },
     "bioinformatics-bulk-rnaseq": {
-      "sha256": "b249ae939d0ba42fffea301e88313472829f22c8c07090a60c0f2a9af4b18078",
-      "bytes": 75251,
+      "sha256": "b83743edae7987c26db4bebbc56f7acd6418dd0e77be773d3ab5a6cd2342754b",
+      "bytes": 75174,
       "embedded-resource-count": 7
     },
     "bioinformatics-cellxgene-census": {
-      "sha256": "db942dc21ebab139341eeef4efcbed9633be05bc1e4c54a97045190cbd1fe120",
-      "bytes": 57736,
+      "sha256": "964436dc43d6bdc28d23f683d6383d2f1db3445cfdebea5de953189146862c49",
+      "bytes": 57654,
       "embedded-resource-count": 4
     },
     "bioinformatics-deeptools": {
@@ -6338,13 +6338,13 @@
       "embedded-resource-count": 8
     },
     "bioinformatics-flowio": {
-      "sha256": "50d140d49c14763d646a7860713b011e32193fb42f27055b4d107a5f3158a218",
-      "bytes": 84022,
+      "sha256": "54a64c1391d544dbd29b59e9e6bc4004c1d2f82135f211f2eb2c86b456a85550",
+      "bytes": 83940,
       "embedded-resource-count": 6
     },
     "bioinformatics-flowkit": {
-      "sha256": "8915daa4421ce18db31b693917b21623d5c819bf79330742fcac1ac010165f5e",
-      "bytes": 31485,
+      "sha256": "9831721d2ce3cc186be629724327d2e0a36f0d4af0f31f5410e0ee0a8e12f67c",
+      "bytes": 31416,
       "embedded-resource-count": 3
     },
     "bioinformatics-geniml": {
@@ -6363,8 +6363,8 @@
       "embedded-resource-count": 5
     },
     "bioinformatics-gget": {
-      "sha256": "72a61b9ce6b89b889073f845643a4f1295a98ba503bc7a36f8eab0e468e13ef0",
-      "bytes": 114142,
+      "sha256": "0d5d64a3cc0009bccc0074a1f2f543acf3fe24a2fa55f37dc6f5a26a468daa4c",
+      "bytes": 114035,
       "embedded-resource-count": 8
     },
     "bioinformatics-gtars": {
@@ -6443,8 +6443,8 @@
       "embedded-resource-count": 2
     },
     "bioinformatics-scanpy": {
-      "sha256": "57d3aca663f7761e3ef9be4f955a11c8c9bb1c8e15a23b65c196502ef207186a",
-      "bytes": 161104,
+      "sha256": "ce1d21cdc84cb9a8c8cb8fdcf9109771615e3e01456a72ff86e9062ffc59367c",
+      "bytes": 161031,
       "embedded-resource-count": 25
     },
     "bioinformatics-scikit-bio": {
@@ -6458,8 +6458,8 @@
       "embedded-resource-count": 2
     },
     "bioinformatics-scvi-tools": {
-      "sha256": "ba31c30a3154f2fe8c4fa1e7e7b228a5a8fb14ab87c73dd30d476fd9c06e40f5",
-      "bytes": 73214,
+      "sha256": "c018aabe6ba53fb186c41ae16ce75423ef99887fc113c28d49559820d89570a5",
+      "bytes": 73150,
       "embedded-resource-count": 8
     },
     "bioinformatics-tiledbvcf": {
@@ -6473,8 +6473,8 @@
       "embedded-resource-count": 7
     },
     "cheminformatics-datamol": {
-      "sha256": "2a22a24db8d1dbdfa7695f8e6756a8618d398cda8765b5ff91dca55a614c06a0",
-      "bytes": 60135,
+      "sha256": "df42955d42a09d617e9a3b799af54629f93683fbeab6b8490d6f3180434276f8",
+      "bytes": 60072,
       "embedded-resource-count": 9
     },
     "cheminformatics-deepchem": {
@@ -6508,8 +6508,8 @@
       "embedded-resource-count": 10
     },
     "cheminformatics-rdkit": {
-      "sha256": "32560dffda73a9c2832e5d6276d073c0faf64a2ba2148eda902096dade6253b9",
-      "bytes": 118274,
+      "sha256": "5fa94ddcd8157859dad04a49477af49ea071daf8b6b447798559f36c5c45c88e",
+      "bytes": 118191,
       "embedded-resource-count": 10
     },
     "cheminformatics-torchdrug": {
@@ -6568,8 +6568,8 @@
       "embedded-resource-count": 19
     },
     "data-science-matplotlib": {
-      "sha256": "7a60692bbf344ef34292afc80399cfc3a6ef4f4a2c4f2f48e156e1dac981cb63",
-      "bytes": 104098,
+      "sha256": "cfb79184ea03ea6f42ff7edd6cdb33db170182363066b001d4697000d6a6eace",
+      "bytes": 103929,
       "embedded-resource-count": 6
     },
     "data-science-networkx": {
@@ -6598,13 +6598,13 @@
       "embedded-resource-count": 7
     },
     "data-science-statistical-analysis": {
-      "sha256": "9d986b62d127b18c9fc2b357e01640cbc2285fc61c69838eb4630bad066df6cb",
-      "bytes": 123845,
+      "sha256": "6be67da92050ca9c36e74da4d6fbcfcbf75f7b1efb364f52efe769cec7533ade",
+      "bytes": 123782,
       "embedded-resource-count": 6
     },
     "data-science-statsmodels": {
-      "sha256": "537d8f8218eb6f6af3687032ce3578a65aa8190e8c05512cbbf453d41d8b6834",
-      "bytes": 135356,
+      "sha256": "d0a8da34a92457cd0cc1a56105fef9013106aa0f116db3a8ff1cb5152e273ccc",
+      "bytes": 135284,
       "embedded-resource-count": 9
     },
     "data-science-usfiscaldata": {
@@ -6688,8 +6688,8 @@
       "embedded-resource-count": 0
     },
     "dsgvo-agb": {
-      "sha256": "7178a098ee64dd8ddb38ada5a8a1aa41e8675b1433f37d602bdddcb0c019d2c2",
-      "bytes": 53279,
+      "sha256": "98516c547d4c52edd2216f3e4553a7614da92bf209f0896239ce19cfcda7be1a",
+      "bytes": 53198,
       "embedded-resource-count": 3
     },
     "dsgvo-agb-saas": {
@@ -6718,13 +6718,13 @@
       "embedded-resource-count": 4
     },
     "dsgvo-impressum-dse": {
-      "sha256": "8918e56686c2442c57d8d6a0c0ffdb2aeac4848c7b0a814afc2045ba0dda5186",
-      "bytes": 46681,
+      "sha256": "28837d4be7e20fdebd9b32eb365f392c9d8c102ef2763aaa24edd98d5a37c5c3",
+      "bytes": 46610,
       "embedded-resource-count": 3
     },
     "dsgvo-website-audit": {
-      "sha256": "386c064fa472e1edb908cff970045e8e89e55fb8d72c74251514d6b5195dea8f",
-      "bytes": 48678,
+      "sha256": "ef5ee0e9965c63f2285e9a61e22f4fc05b3cbffcda233fbe4d8ae48a70f7962b",
+      "bytes": 48621,
       "embedded-resource-count": 3
     },
     "engineering-ai-data-remediation-engineer": {
@@ -6758,8 +6758,8 @@
       "embedded-resource-count": 0
     },
     "engineering-backend-architect-with-memory": {
-      "sha256": "939ebbabc14cfe511b9f0b0f6be6455b42ed7325dc3d12b9d4c8bbbb6e62dcf0",
-      "bytes": 11914,
+      "sha256": "ca80155102d54e99c17a7d35f1cb014211ed5c25d753ac6e3ab3c74cc54bbdac",
+      "bytes": 11837,
       "embedded-resource-count": 0
     },
     "engineering-cantera": {
@@ -7348,8 +7348,8 @@
       "embedded-resource-count": 7
     },
     "lab-automation-opentrons-integration": {
-      "sha256": "a3b84bb7661705f41009d448270ca1fce5076b9790034b81e1a7b8070233b65a",
-      "bytes": 116969,
+      "sha256": "090f9a99cfdeef89e01d8da85eaa0622e5a7a103df559bd1f9e36fe4f4d67913",
+      "bytes": 116891,
       "embedded-resource-count": 15
     },
     "lab-automation-protocolsio-integration": {
@@ -7688,13 +7688,13 @@
       "embedded-resource-count": 8
     },
     "physics-cirq": {
-      "sha256": "08b655e690e26ff2094dc3ac7e706332580b7eae99352b689c4e3631342c20ef",
-      "bytes": 77547,
+      "sha256": "f00962f3e5594a1f0513bf1a8bc6699006825fb0422c712459f54351d27cd455",
+      "bytes": 77439,
       "embedded-resource-count": 7
     },
     "physics-pennylane": {
-      "sha256": "88debd25a96c9d38197a8cca06dd5353ff3be27d6e84531011ddeb01a1ec3314",
-      "bytes": 57707,
+      "sha256": "2b405b82bd92a69af1f72f62d73e2dc2b5fab754974d61a88041aec46296571d",
+      "bytes": 57617,
       "embedded-resource-count": 7
     },
     "physics-qiskit": {
@@ -7808,13 +7808,13 @@
       "embedded-resource-count": 4
     },
     "proteomics-matchms": {
-      "sha256": "ae729fa0b0681f50d60318ed1589891ce784cc3ef1645876eb06cae1d4e5f305",
-      "bytes": 106876,
+      "sha256": "e463c4d63117b7ee3fb879d8d8b6fa90b5dd041248daff1982ccc0e73049b60f",
+      "bytes": 106802,
       "embedded-resource-count": 7
     },
     "proteomics-pyopenms": {
-      "sha256": "996da7b839ac1ba4bfea079e1e0014c11a3d4da3199fb6070573b278cf61bfba",
-      "bytes": 123167,
+      "sha256": "4c25327b058354c61856833ac56a7f4692d6aa98fbd91b9e081962a72e2021e8",
+      "bytes": 123087,
       "embedded-resource-count": 23
     },
     "regulatory-analytical-method-validation": {
@@ -7853,8 +7853,8 @@
       "embedded-resource-count": 4
     },
     "research-experimental-design": {
-      "sha256": "4f38212ce23237a2749a1c4f1c715dabfc976d1f1554260206b9f9b40e73f867",
-      "bytes": 70000,
+      "sha256": "33c72bdad02ebfdb58686426c9d0bfecbb09876b687c02dbbfbf98175fe674cd",
+      "bytes": 69847,
       "embedded-resource-count": 6
     },
     "research-grants": {
@@ -7903,8 +7903,8 @@
       "embedded-resource-count": 8
     },
     "research-statistical-power": {
-      "sha256": "b2002d555543c4463871e7f3475c1b32928cd82f9dba324bad6bcb916e702ea4",
-      "bytes": 80926,
+      "sha256": "07b5446b62c45b741f341ae0f4c690b664bf0d1bbb7a67c2abe46baea33cff30",
+      "bytes": 80724,
       "embedded-resource-count": 5
     },
     "research-synthesist": {
@@ -7973,8 +7973,8 @@
       "embedded-resource-count": 21
     },
     "science-communication-generate-image": {
-      "sha256": "a667723306337ca55ee7ca9c3eb1899cbab140e1268f9e8802029f0f1a1833a4",
-      "bytes": 67384,
+      "sha256": "139b16e3ec51be601734a8271e6fd27fcc48b7e97c639f925e62597a3f63b5a2",
+      "bytes": 67273,
       "embedded-resource-count": 2
     },
     "science-communication-infographics": {

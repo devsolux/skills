@@ -1,12 +1,12 @@
 ---
 name: dsgvo-website-audit
-description: "Website and web-app privacy auditor for German law: cookie consent under § 25 TDDDG, tracking inventory (GTM, pixels, embeds, AI APIs), consent gating before any non-essential storage, consent withdrawal UX per Art. 7(3) DSGVO, Google Consent Mode v2 and TCF pitfalls, server-side tracking review. Use whenever the user shares a site, URL, HAR or frontend code and asks whether it is legally OK or abmahnsicher, mentions Cookie-Banner, Consent, Tracking or Datenschutz, or adds a third-party service to a web property. Produces a norm-cited findings report and cookie-banner texts; pairs with dsgvo-impressum-dse for the policy documents."
+description: "Website and web-app privacy auditor for German law: cookie consent under § 25 TDDDG, tracking inventory (GTM, pixels, embeds, AI APIs), consent gating before any non-essential storage, consent withdrawal UX per Art. 7(3) DSGVO, Google Consent Mode v2 and TCF pitfalls, server-side tracking review. Use whenever the user shares a site, URL, HAR or frontend code and asks whether it is legally OK or abmahnsicher, mentions Cookie-Banner, Consent, Tracking or Datenschutz, or adds a third-party service to a web property. Produces a norm-cited findings report and cookie-banner texts."
 relations: "dsgvo-codebase-audit, dsgvo-impressum-dse, engineering-frontend-developer, paid-media-tracking-specialist"
 metadata:
   category: "dsgvo"
   display-name: "Website DSGVO Audit"
   source-file: "dsgvo/dsgvo-website-audit.md"
-  updated: "2026-10-30"
+  updated: "2026-10-31"
   color: "#0F766E"
   vibe: "Nothing loads before consent, and every finding cites its norm."
 ---

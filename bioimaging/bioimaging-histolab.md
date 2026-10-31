@@ -1,12 +1,12 @@
 ---
 name: bioimaging-histolab
-description: "Extracts and preprocesses whole-slide histology image tiles with Histolab. Use for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E stain normalization, and tile dataset preparation. For multiplexed imaging or deep learning inference pipelines, use pathml."
+description: "Extracts and preprocesses whole-slide histology image tiles with Histolab. Use for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E stain normalization, and tile dataset preparation."
 relations: "bioimaging-cellprofiler, bioimaging-deepspot-m, bioimaging-omero-integration, bioimaging-pathml"
 metadata:
   category: "bioimaging"
   display-name: "Histolab"
   source-file: "bioimaging/bioimaging-histolab.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#7C3AED"
   vibe: "Extracts and preprocesses whole-slide histology image tiles with Histolab."
 ---

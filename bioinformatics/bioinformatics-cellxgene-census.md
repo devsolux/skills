@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-cellxgene-census
-description: "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. Use when you need population-scale cell metadata, gene expression slices, Census summary counts, source H5AD URIs/downloads, embeddings, spatial Census data, or reference atlas comparisons across organisms, tissues, diseases, assays, and cell types. For analyzing your own local single-cell data use scanpy, anndata, or scvi-tools."
+description: "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. Use when you need population-scale cell metadata, gene expression slices, Census summary counts, source H5AD URIs/downloads, embeddings, spatial Census data, or reference atlas comparisons across organisms, tissues, diseases, assays, and cell types."
 relations: "bioinformatics-anndata, bioinformatics-scanpy, bioinformatics-scvelo, bioinformatics-scvi-tools"
 metadata:
   category: "bioinformatics"
   display-name: "CZ CELLxGENE Census"
   source-file: "bioinformatics/bioinformatics-cellxgene-census.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data."
 ---

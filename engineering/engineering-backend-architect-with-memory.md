@@ -1,12 +1,12 @@
 ---
 name: engineering-backend-architect-with-memory
-description: "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes. Use only when a memory service is explicitly configured and authorized; it is a variant of engineering-backend-architect, not a required dependency."
+description: "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes. Use only when a memory service is explicitly configured and authorized."
 relations: "engineering-backend-architect, specialized-mcp-builder"
 metadata:
   category: "engineering"
   display-name: "Backend Architect with Memory (Optional Example)"
   source-file: "engineering/engineering-backend-architect-with-memory.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#2563EB"
   vibe: "Optional backend architecture integration example with configured MCP-backed cross-session memory, decision recall, and handoff notes."
 ---

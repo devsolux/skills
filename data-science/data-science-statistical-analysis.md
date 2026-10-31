@@ -1,12 +1,12 @@
 ---
 name: data-science-statistical-analysis
-description: "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods. For low-level model APIs, see the statsmodels and pymc skills."
+description: "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods."
 relations: "academic-statistician, bioinformatics-bulk-rnaseq, bioinformatics-deeptools, bioinformatics-flowio, bioinformatics-flowkit, bioinformatics-phylogenetics, bioinformatics-pydeseq2, bioinformatics-qiime2-amplicon, bioinformatics-scanpy, bioinformatics-scikit-bio, clinical-research-scikit-survival, data-science-exploratory-data-analysis, data-science-scientific-visualization, data-science-statsmodels, healthcare-ai-pyhealth, machine-learning-pymc, machine-learning-scikit-learn, machine-learning-shap, machine-learning-umap-learn, preclinical-relsa-severity-assessment, research-experimental-design, research-statistical-power, systems-biology-pathway-enrichment"
 metadata:
   category: "data-science"
   display-name: "Statistical Analysis"
   source-file: "data-science/data-science-statistical-analysis.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0369A1"
   vibe: "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting."
 ---

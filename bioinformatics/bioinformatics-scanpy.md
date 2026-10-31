@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-scanpy
-description: "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad. Applies to established exploratory scRNA-seq workflows with explicit count and expression provenance; complementary skills cover scvi-tools models and AnnData format details."
+description: "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad. Applies to established exploratory scRNA-seq workflows with explicit count and expression provenance."
 relations: "bioimaging-deepspot-m, bioinformatics-anndata, bioinformatics-bulk-rnaseq, bioinformatics-cellxgene-census, bioinformatics-flowio, bioinformatics-flowkit, bioinformatics-scvelo, bioinformatics-scvi-tools, bioinformatics-waypoint-bio, data-science-statistical-analysis, systems-biology-arboreto, systems-biology-pathway-enrichment"
 metadata:
   category: "bioinformatics"
   display-name: "Scanpy: Single-Cell Analysis"
   source-file: "bioinformatics/bioinformatics-scanpy.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad."
 ---

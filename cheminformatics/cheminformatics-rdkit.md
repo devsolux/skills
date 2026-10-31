@@ -1,12 +1,12 @@
 ---
 name: cheminformatics-rdkit
-description: "Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. For standard workflows with simpler interface, use datamol (wrapper around RDKit). Use rdkit for advanced control, custom sanitization, specialized algorithms."
+description: "Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. Use rdkit for advanced control, custom sanitization, specialized algorithms."
 relations: "cheminformatics-datamol, cheminformatics-deepchem, cheminformatics-diffdock, cheminformatics-medchem, cheminformatics-molfeat, cheminformatics-pytdc, cheminformatics-torchdrug, materials-chemistry-rowan, protein-design-tamarind"
 metadata:
   category: "cheminformatics"
   display-name: "RDKit Cheminformatics Toolkit"
   source-file: "cheminformatics/cheminformatics-rdkit.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#BE123C"
   vibe: "Cheminformatics toolkit for fine-grained molecular control."
 ---

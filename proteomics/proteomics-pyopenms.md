@@ -1,12 +1,12 @@
 ---
 name: proteomics-pyopenms
-description: "Processes mass spectrometry data with pyOpenMS. Supports proteomics and metabolomics workflows—feature detection, peptide/protein identification, label-free quantification, adduct/accurate-mass annotation, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms. For simple spectral comparison and small-molecule library matching use matchms."
+description: "Processes mass spectrometry data with pyOpenMS. Supports proteomics and metabolomics workflows—feature detection, peptide/protein identification, label-free quantification, adduct/accurate-mass annotation, and complex LC-MS/MS pipelines. Supports extensive file formats and algorithms."
 relations: "proteomics-matchms, systems-biology-pathway-enrichment"
 metadata:
   category: "proteomics"
   display-name: "PyOpenMS"
   source-file: "proteomics/proteomics-pyopenms.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0369A1"
   vibe: "Processes mass spectrometry data with pyOpenMS."
 ---

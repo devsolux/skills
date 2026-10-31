@@ -1,12 +1,12 @@
 ---
 name: dsgvo-agb
-description: "AGB reviewer for non-SaaS businesses under German law: general terms for classic commerce, online shops and retail, trades, agencies and service companies — AGB-Kontrolle per §§ 305-310 BGB, consumer-protection duties where customers are Verbraucher (Button-Lösung § 312j BGB, Widerrufsbelehrung §§ 355-357 BGB, price display per PAngV), delivery, Eigentumsvorbehalt, Gewährleistung and liability clauses, and payment terms including optional Paddle/Stripe/PayPal provider notes. Use whenever the user shares or drafts AGB, shop terms, Lieferbedingungen or service terms for a non-SaaS business. For SaaS and subscription-software terms use the companion skill dsgvo-agb-saas."
+description: "AGB reviewer for non-SaaS businesses under German law: general terms for classic commerce, online shops and retail, trades, agencies and service companies — AGB-Kontrolle per §§ 305-310 BGB, consumer-protection duties where customers are Verbraucher (Button-Lösung § 312j BGB, Widerrufsbelehrung §§ 355-357 BGB, price display per PAngV), delivery, Eigentumsvorbehalt, Gewährleistung and liability clauses, and payment terms including optional Paddle/Stripe/PayPal provider notes. Use whenever the user shares or drafts AGB, shop terms, Lieferbedingungen or service terms for a non-SaaS business."
 relations: "dsgvo-agb-saas, dsgvo-avv-vendors, dsgvo-impressum-dse, support-legal-compliance-checker"
 metadata:
   category: "dsgvo"
   display-name: "AGB (Allgemeine Geschäftsbedingungen)"
   source-file: "dsgvo/dsgvo-agb.md"
-  updated: "2026-10-30"
+  updated: "2026-10-31"
   color: "#4338CA"
   vibe: "Terms that match how the business actually delivers, checked clause by clause."
 ---

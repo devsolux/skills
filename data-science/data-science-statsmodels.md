@@ -1,12 +1,12 @@
 ---
 name: data-science-statsmodels
-description: "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects, model comparison and time series forecasting with explicit design and uncertainty checks. Used for econometrics and statistical modeling; for guided test selection with APA reporting, see statistical-analysis."
+description: "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects, model comparison and time series forecasting with explicit design and uncertainty checks. Used for econometrics and statistical modeling."
 relations: "data-science-statistical-analysis, machine-learning-aeon, machine-learning-pymc, machine-learning-timesfm-forecasting, preclinical-relsa-severity-assessment, research-experimental-design, research-statistical-power"
 metadata:
   category: "data-science"
   display-name: "Statsmodels: Statistical Modeling and Econometrics"
   source-file: "data-science/data-science-statsmodels.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#0369A1"
   vibe: "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX."
 ---

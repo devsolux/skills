@@ -1,12 +1,12 @@
 ---
 name: bioinformatics-scvi-tools
-description: "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression. Use for generative modeling, reference mapping, multimodal analysis, or model-based uncertainty; use scanpy for standard preprocessing and exploratory analysis."
+description: "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression. Use for generative modeling, reference mapping, multimodal analysis, or model-based uncertainty."
 relations: "bioinformatics-anndata, bioinformatics-cellxgene-census, bioinformatics-scanpy, bioinformatics-scvelo"
 metadata:
   category: "bioinformatics"
   display-name: "scvi-tools"
   source-file: "bioinformatics/bioinformatics-scvi-tools.md"
-  updated: "2026-10-20"
+  updated: "2026-10-31"
   color: "#B45309"
   vibe: "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression."
 ---

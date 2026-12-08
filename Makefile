@@ -10,22 +10,18 @@ GITHUB_FULL ?= $(GITHUB_ORG)/$(GITHUB_REPO)
 # Fallback if you add origin by hand instead of gh repo create:
 GIT_REMOTE_SSH ?= git@github.com:$(GITHUB_FULL).git
 
-.PHONY: git-check github-check github-auth git-init git-main github-initial-commit \
-	github-repo-create github-remote-ssh github-verify github-pull github-push github-bootstrap \
-	db-status db-check db-update
+.PHONY: check catalog test git-check github-check github-auth git-init git-main \
+	github-initial-commit github-repo-create github-remote-ssh github-verify \
+	github-pull github-push github-bootstrap
 
-# -----------------------------------------------------------------------------
-# skills.db artifact — thin wrappers around ./skills-db.sh (offline, macOS bash 3.2 compatible)
-# -----------------------------------------------------------------------------
+check:
+	./collection.sh check
 
-db-status:
-	./skills-db.sh status
+catalog:
+	./collection.sh update
 
-db-check:
-	./skills-db.sh check
-
-db-update:
-	./skills-db.sh update
+test:
+	./collection.sh test
 
 git-check:
 	@command -v git >/dev/null 2>&1 || { echo "error: git is required"; exit 1; }

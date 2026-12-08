@@ -1,177 +1,107 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Single-file agent skill catalog",
+  "title": "ALP skill package catalog",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "$schema",
-    "schema-version",
-    "format",
-    "updated",
-    "skill-count",
-    "category-count",
-    "relation-pair-count",
-    "categories",
-    "skills",
-    "integrity"
+    "$schema", "schema-version", "format", "updated", "skill-count",
+    "category-count", "relation-pair-count", "categories", "skills", "integrity"
   ],
   "properties": {
-    "$schema": {
-      "const": "./catalogs.schema.json"
-    },
-    "schema-version": {
-      "const": 1
-    },
-    "format": {
-      "const": "single-file-agent-skills"
-    },
-    "updated": {
-      "type": "string",
-      "format": "date"
-    },
-    "skill-count": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "category-count": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "relation-pair-count": {
-      "type": "integer",
-      "minimum": 0
-    },
+    "$schema": { "const": "./catalogs.schema.json" },
+    "schema-version": { "const": 2 },
+    "format": { "const": "alp-skill-packages" },
+    "updated": { "type": "string", "format": "date" },
+    "skill-count": { "type": "integer", "minimum": 1 },
+    "category-count": { "type": "integer", "minimum": 1 },
+    "relation-pair-count": { "type": "integer", "minimum": 0 },
     "categories": {
       "type": "array",
+      "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": [
-          "name",
-          "prefix",
-          "count"
-        ],
+        "required": ["name", "count"],
         "properties": {
-          "name": {
-            "type": "string",
-            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-            "minLength": 1,
-            "maxLength": 64
-          },
-          "prefix": {
-            "type": "string",
-            "pattern": "^[a-z0-9-]+-$"
-          },
-          "count": {
-            "type": "integer",
-            "minimum": 1
-          }
+          "name": { "$ref": "#/$defs/slug" },
+          "count": { "type": "integer", "minimum": 1 }
         }
       }
     },
     "skills": {
       "type": "array",
       "minItems": 1,
-      "items": {
-        "$ref": "#/$defs/skill"
-      }
+      "items": { "$ref": "#/$defs/skill" }
     },
     "integrity": {
       "type": "object",
+      "propertyNames": { "$ref": "#/$defs/slug" },
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": [
-          "sha256",
-          "bytes",
-          "embedded-resource-count"
-        ],
+        "required": ["sha256", "bytes", "resources"],
         "properties": {
-          "sha256": {
-            "type": "string",
-            "pattern": "^[a-f0-9]{64}$"
-          },
-          "bytes": {
-            "type": "integer",
-            "minimum": 1
-          },
-          "embedded-resource-count": {
-            "type": "integer",
-            "minimum": 0
+          "sha256": { "$ref": "#/$defs/hash" },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "resources": {
+            "type": "object",
+            "propertyNames": { "pattern": "^(references|scripts|assets|templates)/.+$" },
+            "additionalProperties": { "$ref": "#/$defs/hash" }
           }
         }
       }
     }
   },
   "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "strings": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    },
     "skill": {
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "name",
-        "description",
-        "relations",
-        "metadata"
-      ],
+      "required": ["path", "name", "description", "license", "allowed-tools", "metadata"],
       "properties": {
-        "name": {
-          "type": "string",
-          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-          "minLength": 1,
-          "maxLength": 64
-        },
-        "description": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 1024
-        },
-        "relations": {
-          "type": "string",
-          "pattern": "^(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:, [a-z0-9]+(?:-[a-z0-9]+)*)*)?$"
-        },
-        "metadata": {
-          "$ref": "#/$defs/metadata"
-        }
+        "path": { "type": "string", "pattern": "^[a-z0-9-]+/[a-z0-9-]+/SKILL\\.md$" },
+        "name": { "$ref": "#/$defs/slug", "maxLength": 58 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 1024 },
+        "license": { "const": "MIT" },
+        "compatibility": { "type": ["string", "null"], "maxLength": 500 },
+        "allowed-tools": { "type": "string" },
+        "metadata": { "$ref": "#/$defs/metadata" }
       }
     },
     "metadata": {
       "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "category",
-        "display-name",
-        "source-file",
-        "updated",
-        "color",
-        "vibe"
-      ],
+      "required": ["category", "display-name", "updated", "alp"],
       "properties": {
-        "category": {
+        "category": { "$ref": "#/$defs/slug" },
+        "display-name": { "type": "string", "minLength": 1 },
+        "updated": { "type": "string", "format": "date" },
+        "color": { "type": "string", "pattern": "^#[0-9A-F]{6}$" },
+        "vibe": { "type": "string" },
+        "relations": {
           "type": "string",
-          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-          "minLength": 1,
-          "maxLength": 64
+          "pattern": "^(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:, [a-z0-9]+(?:-[a-z0-9]+)*)*)?$"
         },
-        "display-name": {
-          "type": "string",
-          "minLength": 1
-        },
-        "source-file": {
-          "type": "string",
-          "pattern": "^[a-z0-9-]+/[a-z0-9-]+\\.md$"
-        },
-        "updated": {
-          "type": "string",
-          "format": "date",
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
-        },
-        "color": {
-          "type": "string",
-          "pattern": "^#[0-9A-F]{6}$"
-        },
-        "vibe": {
-          "type": "string",
-          "minLength": 1
+        "alp": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["version", "author", "tags", "required_capabilities"],
+          "properties": {
+            "version": { "type": "string", "minLength": 1 },
+            "author": { "type": "string", "minLength": 1 },
+            "tags": { "$ref": "#/$defs/strings", "minItems": 2, "maxItems": 5 },
+            "required_capabilities": { "$ref": "#/$defs/strings" },
+            "depends": { "$ref": "#/$defs/strings" },
+            "user_invocable": { "type": "boolean" },
+            "disable_model_invocation": { "type": "boolean" },
+            "platforms": { "$ref": "#/$defs/strings" },
+            "prerequisites": { "$ref": "#/$defs/strings" }
+          }
         }
       }
     }

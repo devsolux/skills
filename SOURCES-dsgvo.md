@@ -8,18 +8,18 @@ imported material. Nothing here changes the license of this repository.
 All source material was **reworked, condensed and re-organized** for this
 collection (terminology unified to "DSGVO", "TDDDG", "DDG"; broken or
 tool-specific references removed; long legal reference material moved into
-embedded resources). Templates were adapted more closely than prose, but are
+package references). Templates were adapted more closely than prose, but are
 not verbatim copies.
 
 ## Sources used
 
 | Source | License | Author | Adapted into |
 |---|---|---|---|
-| [lxhelili/dsgvo-audit](https://github.com/lxhelili/dsgvo-audit) | MIT — Copyright (c) 2026 Lavdim Xhelili | Lavdim Xhelili | `dsgvo-website-audit`, `dsgvo-impressum-dse`, `dsgvo-codebase-audit`, `dsgvo-avv-vendors`, `dsgvo-datenpanne-dsar` |
-| [waldo-van-der-code/gdpr-dsgvo-audit](https://github.com/waldo-van-der-code/gdpr-dsgvo-audit) | MIT — Copyright (c) 2026 Waldo Vanderhaeghen | Waldo Vanderhaeghen | `dsgvo-website-audit`, `dsgvo-impressum-dse`, `dsgvo-codebase-audit`, `dsgvo-avv-vendors`, `dsgvo-agb`, `dsgvo-agb-saas`, `dsgvo-bfsg-accessibility`, `dsgvo-datenpanne-dsar` |
-| [Klotzkette/claude-fuer-deutsches-recht](https://github.com/Klotzkette/claude-fuer-deutsches-recht) | Apache-2.0 OR MIT (dual; MIT terms applied here) — Copyright 2026 Klotzkette | Klotzkette | `dsgvo-datenpanne-dsar` (data-protection parts: `datenschutzrecht`); `dsgvo-agb` (AGB/e-commerce law parts: `agb-recht-pruefer`, `ecommerce-recht`) |
-| [mukul975/Privacy-Data-Protection-Skills](https://github.com/mukul975/Privacy-Data-Protection-Skills) | Apache-2.0 | mukul975 | GDPR/DSGVO-relevant procedures in `dsgvo-website-audit`, `dsgvo-impressum-dse`, `dsgvo-codebase-audit`, `dsgvo-avv-vendors`, `dsgvo-datenpanne-dsar` |
-| [ccplugins/awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins) | Apache-2.0 | ccplugins contributors | Payment-data handling rules in `dsgvo-avv-vendors` (`references/payment-prozessoren.md`) |
+| [lxhelili/dsgvo-audit](https://github.com/lxhelili/dsgvo-audit) | MIT — Copyright (c) 2026 Lavdim Xhelili | Lavdim Xhelili | `dsgvo/website-privacy-audit`, `dsgvo/impressum-dse`, `dsgvo/privacy-codebase-audit`, `dsgvo/avv-vendors`, `dsgvo/datenpanne-dsar` |
+| [waldo-van-der-code/gdpr-dsgvo-audit](https://github.com/waldo-van-der-code/gdpr-dsgvo-audit) | MIT — Copyright (c) 2026 Waldo Vanderhaeghen | Waldo Vanderhaeghen | `dsgvo/website-privacy-audit`, `dsgvo/impressum-dse`, `dsgvo/privacy-codebase-audit`, `dsgvo/avv-vendors`, `dsgvo/agb`, `dsgvo/agb-saas`, `dsgvo/bfsg-accessibility`, `dsgvo/datenpanne-dsar` |
+| [Klotzkette/claude-fuer-deutsches-recht](https://github.com/Klotzkette/claude-fuer-deutsches-recht) | Apache-2.0 OR MIT (dual; MIT terms applied here) — Copyright 2026 Klotzkette | Klotzkette | `dsgvo/datenpanne-dsar` (data-protection parts: `datenschutzrecht`); `dsgvo/agb` (AGB/e-commerce law parts: `agb-recht-pruefer`, `ecommerce-recht`) |
+| [mukul975/Privacy-Data-Protection-Skills](https://github.com/mukul975/Privacy-Data-Protection-Skills) | Apache-2.0 | mukul975 | GDPR/DSGVO-relevant procedures in `dsgvo/website-privacy-audit`, `dsgvo/impressum-dse`, `dsgvo/privacy-codebase-audit`, `dsgvo/avv-vendors`, `dsgvo/datenpanne-dsar` |
+| [ccplugins/awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins) | Apache-2.0 | ccplugins contributors | Payment-data handling rules in `dsgvo/avv-vendors` (`references/payment-prozessoren.md`) |
 
 ## License notices
 
@@ -116,7 +116,7 @@ not used.
 > the License.
 
 Only the `privacy-pagamenti` skill (payment-data handling) informed
-`references/payment-prozessoren.md` in `dsgvo-avv-vendors`.
+`references/payment-prozessoren.md` in `dsgvo/avv-vendors`.
 
 ## Scope notes
 
@@ -126,8 +126,8 @@ Only the `privacy-pagamenti` skill (payment-data handling) informed
   were used; other legal domains in that repository were not.
 - From `waldo-van-der-code/gdpr-dsgvo-audit` the consumer-law parts of
   `shop-check` (PAngV, Button-Lösung, Widerrufsbelehrung) informed
-  `dsgvo-impressum-dse`, `dsgvo-agb-saas` and — per the 2026-10-30 extension —
-  `dsgvo-agb`.
+  `dsgvo/impressum-dse`, `dsgvo/agb-saas` and — per the 2026-10-30 extension —
+  `dsgvo/agb`.
 - Reference only, **not adapted**: `vasilyu1983/ai-agents-public`
   (`software-payments` platform comparison) has no license file; no content was
   copied from it. Payment-provider facts in `references/payment-prozessoren.md`

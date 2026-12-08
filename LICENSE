@@ -1,48 +1,21 @@
-Proprietary License
+MIT License
 
 Copyright (c) 2026 Devsolux - Baris Aydin (https://devsolux.com)
-All rights reserved.
 
-This collection, including its maintenance tooling, catalogs, schemas,
-tests, documentation, original skill definitions and generated artifacts
-(the "Collection"), is the confidential and proprietary property of the
-copyright holder. It is a private project and is not open source.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1. No license grant. No right or license to use, copy, modify, merge,
-   publish, distribute, sublicense, sell, host, deploy or create derivative
-   works of the Collection is granted, whether expressly, by implication,
-   estoppel or otherwise, except under a separate written agreement signed
-   by the copyright holder.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. Restrictions. Without prior written permission of the copyright holder,
-   you may not disclose, reproduce, distribute, publish, make available as a
-   service, reverse engineer, decompile or disassemble the Collection or any
-   part of it, or remove or alter any copyright or proprietary notice.
-
-3. Confidentiality. Anyone who receives access to the Collection must keep
-   it confidential, use it only for the purpose authorized by the copyright
-   holder, and return or destroy all copies upon request.
-
-4. Third-party materials. Skill instructions and embedded resources that
-   were imported from third-party sources remain subject to their original
-   rights and notices. This License does not relicense them, and the
-   copyright holder claims no rights in them beyond the selection,
-   arrangement, packaging and original additions of this Collection.
-   Attribution for imported material is maintained by the copyright holder
-   outside the skill files.
-
-5. No warranty. THE COLLECTION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-
-6. Limitation of liability. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
-   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
-   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
-   THE COLLECTION OR THE USE OR OTHER DEALINGS IN THE COLLECTION.
-
-7. Termination. Any use of the Collection in violation of this License
-   immediately terminates any permission granted by the copyright holder.
-
-Licensing inquiries: https://devsolux.com
-
-Copyright (c) 2026 Devsolux - Baris Aydin - devsolux.com
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

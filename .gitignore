@@ -4,8 +4,3 @@ __MACOSX/
 __pycache__/
 *.py[cod]
 .venv/
-dist/
-*.db
-*.db-journal
-*.db-wal
-*.db-shm

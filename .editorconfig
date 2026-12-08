@@ -6,7 +6,7 @@ end_of_line = lf
 insert_final_newline = true
 
 [*.md]
-# Keep deliberate Markdown hard breaks and literal embedded resource bytes.
+# Keep deliberate Markdown hard breaks.
 trim_trailing_whitespace = false
 
 [*.{py,json,sh}]

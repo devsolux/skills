@@ -1,4 +1,4 @@
-VERSION ?= 1.0.0
+VERSION ?= 2.0.0
 
 # -----------------------------------------------------------------------------
 # GitHub — CLI auth, local repo init, gh repo create, push (override as needed)
